@@ -64,6 +64,50 @@
         "community-a620d469b204a55912856084eae1f92a299b4852/icons/svg/",
         "community-a620d469b204a55912856084eae1f92a299b4852/icons/png/"
       ]
+    },
+    "devicon": {
+      "name": "Devicon developer and DevOps tools",
+      "page": "https://devicon.dev/",
+      "terms": "https://github.com/devicons/devicon/blob/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/LICENSE",
+      "release": "v2.18.0",
+      "url": "https://codeload.github.com/devicons/devicon/zip/ff435a0fff0391aefbf70d63a3fe7cfe64f82df0",
+      "sha256": "7890abcb94fd2b54c7fcce6fc5c1ef1c544dccf93ae40b6121db6fb627288a41",
+      "licenseNote": "Devicon's collection uses the MIT license. Retain its notice with redistributed artwork and follow the individual brand owner's logo guidance.",
+      "includePrefixes": [
+        "devicon-ff435a0fff0391aefbf70d63a3fe7cfe64f82df0/icons/"
+      ]
+    },
+    "lobe-icons": {
+      "name": "Lobe Icons for AI tools, models and frameworks",
+      "page": "https://github.com/lobehub/lobe-icons/tree/4ebfe28613454d2b6e71f7d40c44286d6624a155",
+      "terms": "https://github.com/lobehub/lobe-icons/blob/4ebfe28613454d2b6e71f7d40c44286d6624a155/LICENSE",
+      "release": "v6.21.0",
+      "url": "https://codeload.github.com/lobehub/lobe-icons/zip/4ebfe28613454d2b6e71f7d40c44286d6624a155",
+      "sha256": "76e6cae4969515978240ddd8974ce4373fc8f713b57ec7d770ed2cb5c155c220",
+      "licenseNote": "LobeHub's community-maintained collection uses the MIT license. Retain its notice with redistributed artwork and follow each brand owner's usage guidelines.",
+      "includePrefixes": [
+        "lobe-icons-4ebfe28613454d2b6e71f7d40c44286d6624a155/packages/static-svg/icons/",
+        "lobe-icons-4ebfe28613454d2b6e71f7d40c44286d6624a155/packages/static-png/dark/",
+        "lobe-icons-4ebfe28613454d2b6e71f7d40c44286d6624a155/packages/static-png/light/"
+      ],
+      "ignoredSymlinks": [
+        "lobe-icons-4ebfe28613454d2b6e71f7d40c44286d6624a155/.claude/skills"
+      ]
+    },
+    "simple-icons": {
+      "name": "Simple Icons for tool and service brands",
+      "page": "https://github.com/simple-icons/simple-icons/releases/tag/16.40.0",
+      "terms": "https://github.com/simple-icons/simple-icons/blob/e3b386971d784df2da5144b592cdda58c4fb1c75/DISCLAIMER.md",
+      "release": "16.40.0",
+      "url": "https://codeload.github.com/simple-icons/simple-icons/zip/e3b386971d784df2da5144b592cdda58c4fb1c75",
+      "sha256": "e1f3c8398afd41dd18b2be8f36c9851759e45578ff2dc84f5cdef0eedb686ed6",
+      "licenseNote": "Simple Icons releases its project under CC0. Individual marks can have separate brand guidance or license terms. Consult the project disclaimer and each icon's entry in data/simple-icons.json in the archived ZIP.",
+      "includePrefixes": [
+        "simple-icons-e3b386971d784df2da5144b592cdda58c4fb1c75/icons/"
+      ],
+      "ignoredSymlinks": [
+        "simple-icons-e3b386971d784df2da5144b592cdda58c4fb1c75/.nvmrc"
+      ]
     }
   }
 }

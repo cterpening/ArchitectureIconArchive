@@ -1,0 +1,47 @@
+{
+  "sections": [
+    {
+      "name": "CI/CD and delivery",
+      "tools": [
+        {"name": "GitHub Actions", "source": "devicon", "member": "icons/githubactions/githubactions-original.svg"},
+        {"name": "GitLab", "source": "devicon", "member": "icons/gitlab/gitlab-original.svg"},
+        {"name": "Jenkins", "source": "devicon", "member": "icons/jenkins/jenkins-original.svg"},
+        {"name": "CircleCI", "source": "simple-icons", "member": "icons/circleci.svg"},
+        {"name": "Argo CD", "source": "devicon", "member": "icons/argocd/argocd-original.svg"},
+        {"name": "Flux", "source": "simple-icons", "member": "icons/flux.svg"},
+        {"name": "Tekton", "source": "simple-icons", "member": "icons/tekton.svg"},
+        {"name": "Buildkite", "source": "simple-icons", "member": "icons/buildkite.svg"}
+      ]
+    },
+    {
+      "name": "Infrastructure and observability",
+      "tools": [
+        {"name": "Docker", "source": "devicon", "member": "icons/docker/docker-original.svg"},
+        {"name": "Kubernetes", "source": "devicon", "member": "icons/kubernetes/kubernetes-original.svg"},
+        {"name": "Helm", "source": "devicon", "member": "icons/helm/helm-original.svg"},
+        {"name": "Terraform", "source": "devicon", "member": "icons/terraform/terraform-original.svg"},
+        {"name": "Ansible", "source": "devicon", "member": "icons/ansible/ansible-original.svg"},
+        {"name": "Prometheus", "source": "devicon", "member": "icons/prometheus/prometheus-original.svg"},
+        {"name": "Grafana", "source": "devicon", "member": "icons/grafana/grafana-original.svg"},
+        {"name": "OpenTelemetry", "source": "simple-icons", "member": "icons/opentelemetry.svg"}
+      ]
+    },
+    {
+      "name": "AI tools and models",
+      "tools": [
+        {"name": "Claude", "source": "lobe-icons", "member": "icons/claude-color.svg"},
+        {"name": "OpenAI", "source": "lobe-icons", "member": "icons/openai.svg"},
+        {"name": "Gemini", "source": "lobe-icons", "member": "icons/gemini-color.svg"},
+        {"name": "Hugging Face", "source": "lobe-icons", "member": "icons/huggingface-color.svg"},
+        {"name": "Mistral AI", "source": "lobe-icons", "member": "icons/mistral-color.svg"},
+        {"name": "Ollama", "source": "lobe-icons", "member": "icons/ollama.svg"},
+        {"name": "LangChain", "source": "lobe-icons", "member": "icons/langchain-color.svg"},
+        {"name": "Cursor", "source": "lobe-icons", "member": "icons/cursor.svg"},
+        {"name": "Claude Code", "source": "lobe-icons", "member": "icons/claudecode-color.svg"},
+        {"name": "Codex", "source": "lobe-icons", "member": "icons/codex-color.svg"},
+        {"name": "GitHub Copilot", "source": "lobe-icons", "member": "icons/githubcopilot.svg"},
+        {"name": "OpenCode", "source": "lobe-icons", "member": "icons/opencode.svg"}
+      ]
+    }
+  ]
+}

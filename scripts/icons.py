@@ -74,6 +74,30 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8-sig"), object_pairs_hook=unique)
 
 
+def check_selection(prefixes: list[str], links: list[str] | tuple[str, ...]) -> None:
+    if not isinstance(prefixes, list):
+        raise ValueError("includePrefixes must be an array of ZIP directory prefixes")
+    for prefix in prefixes:
+        if not isinstance(prefix, str) or not prefix.endswith("/"):
+            raise ValueError("Directory prefixes must end with a slash")
+        check_member(prefix)
+    if not isinstance(links, (list, tuple)):
+        raise ValueError("ignoredSymlinks must be an array of exact ZIP member names")
+    normalized_prefixes = [unicodedata.normalize("NFC", prefix).casefold() for prefix in prefixes]
+    seen = set()
+    for link in links:
+        if not isinstance(link, str) or link.endswith("/"):
+            raise ValueError("An ignored symlink must name a file entry")
+        check_member(link)
+        name = unicodedata.normalize("NFC", link).casefold()
+        if name in seen:
+            raise ValueError("Duplicate ignored symlink name")
+        if not prefixes or any(name.startswith(prefix) or prefix.startswith(name + "/")
+                               for prefix in normalized_prefixes):
+            raise ValueError("Ignored symlinks must be outside all selected directories")
+        seen.add(name)
+
+
 def read_catalog(path: Path) -> dict:
     data = read_json(path)
     if data.get("version") != 1 or not isinstance(data.get("sources"), dict):
@@ -96,13 +120,7 @@ def read_catalog(path: Path) -> dict:
             https(record["url"])
         if record["sha256"] is not None:
             fingerprint(record["sha256"])
-        prefixes = record.get("includePrefixes", [])
-        if not isinstance(prefixes, list):
-            raise ValueError("includePrefixes must be an array of ZIP directory prefixes")
-        for prefix in prefixes:
-            if not isinstance(prefix, str) or not prefix.endswith("/"):
-                raise ValueError("Directory prefixes must end with a slash")
-            check_member(prefix)
+        check_selection(record.get("includePrefixes", []), record.get("ignoredSymlinks", []))
     return data["sources"]
 
 
@@ -133,17 +151,22 @@ def scan(stream, limit: int, output=None) -> tuple[str, int]:
     return hasher.hexdigest(), size
 
 
-def inventory(pack: zipfile.ZipFile, prefixes: list[str]) -> list[dict]:
+def inventory(pack: zipfile.ZipFile, prefixes: list[str], ignored_symlinks: list[str] | tuple[str, ...] = ()) -> list[dict]:
+    check_selection(prefixes, ignored_symlinks)
     entries = pack.infolist()
     if len(entries) > ENTRY_LIMIT or sum(item.file_size for item in entries) > EXPANDED_LIMIT:
         raise ValueError("Icon archive exceeds the entry or expansion limit")
     known, directories, files, images = {}, set(), set(), []
+    missing_links = set(ignored_symlinks)
     for item in entries:
         parts = check_member(item.orig_filename)
         if item.flag_bits & 1:
             raise ValueError("Encrypted ZIP entries are unsupported")
         kind = stat.S_IFMT(item.external_attr >> 16)
-        if kind not in (0, stat.S_IFREG, stat.S_IFDIR) or (item.external_attr & 0x400):
+        ignored = item.orig_filename in missing_links
+        if ignored and (item.create_system != 3 or kind != stat.S_IFLNK or item.is_dir()):
+            raise ValueError("Declared ignored entry is not a Unix symlink")
+        if (not ignored and kind not in (0, stat.S_IFREG, stat.S_IFDIR)) or (item.external_attr & 0x400):
             raise ValueError("Archive contains a link or special file")
         for end in range(1, len(parts) + 1):
             name = "/".join(parts[:end])
@@ -154,6 +177,11 @@ def inventory(pack: zipfile.ZipFile, prefixes: list[str]) -> list[dict]:
             if name in files or (not is_dir and name in directories):
                 raise ValueError("Archive contains duplicate or conflicting paths")
             (directories if is_dir else files).add(name)
+        if ignored:
+            # Register the file path above so no other member can descend through it.
+            # Its payload is never opened and the entry cannot reach the icon inventory.
+            missing_links.remove(item.orig_filename)
+            continue
         if (item.is_dir() or PurePosixPath(item.filename).suffix.lower() not in IMAGE_TYPES
                 or "__MACOSX" in parts or parts[-1].startswith("._")
                 or (prefixes and not item.filename.startswith(tuple(prefixes)))):
@@ -163,17 +191,19 @@ def inventory(pack: zipfile.ZipFile, prefixes: list[str]) -> list[dict]:
         with pack.open(item) as stream:
             digest, size = scan(stream, IMAGE_LIMIT)
         images.append({"path": item.filename, "sha256": digest, "bytes": size})
+    if missing_links:
+        raise ValueError("Expected ignored symlink is missing from the archive")
     if not images:
         raise ValueError("No SVG or PNG icons matched this source")
     return sorted(images, key=lambda item: item["path"])
 
 
-def inspect(blob: Path, prefixes: list[str]) -> tuple[str, int, list[dict]]:
+def inspect(blob: Path, prefixes: list[str], ignored_symlinks: list[str] | tuple[str, ...] = ()) -> tuple[str, int, list[dict]]:
     with blob.open("rb") as stream:
         digest, size = scan(stream, PACK_LIMIT)
         stream.seek(0)
         with zipfile.ZipFile(stream) as pack:
-            icons = inventory(pack, prefixes)
+            icons = inventory(pack, prefixes, ignored_symlinks)
     return digest, size, icons
 
 
@@ -182,12 +212,14 @@ def verify(folder: Path, key: str, source: dict, release: str) -> dict:
     if (receipt["version"] != 1 or receipt["id"] != key or receipt["release"] != release
             or not isinstance(receipt["includePrefixes"], list)):
         raise ValueError("Stored manifest does not match the requested source and release")
+    ignored_symlinks = receipt.get("ignoredSymlinks", [])
     if release == source["release"]:
-        if receipt["includePrefixes"] != source.get("includePrefixes", []):
+        if (receipt["includePrefixes"] != source.get("includePrefixes", [])
+                or ignored_symlinks != source.get("ignoredSymlinks", [])):
             raise ValueError("Icon selection changed; choose a new catalog release")
         if source.get("sha256") and receipt["sha256"] != fingerprint(source["sha256"]):
             raise ValueError("Stored archive differs from the catalog pin")
-    digest, size, icons = inspect(plain_path(folder / "source.zip"), receipt["includePrefixes"])
+    digest, size, icons = inspect(plain_path(folder / "source.zip"), receipt["includePrefixes"], ignored_symlinks)
     if digest != receipt["sha256"] or size != receipt["bytes"] or icons != receipt["icons"]:
         raise ValueError("Stored archive or icon inventory failed verification")
     return receipt
@@ -223,12 +255,14 @@ def fetch(folder: Path, key: str, source: dict, local: Path | None, expected: st
             digest, size = scan(stream, PACK_LIMIT, dest)
         if expected and digest != expected:
             raise ValueError("Downloaded or imported ZIP checksum mismatch")
+        ignored_symlinks = source.get("ignoredSymlinks", [])
         with zipfile.ZipFile(blob) as pack:
-            icons = inventory(pack, source.get("includePrefixes", []))
+            icons = inventory(pack, source.get("includePrefixes", []), ignored_symlinks)
         receipt = {"version": 1, "id": key, "release": source["release"], "name": source["name"],
                    "page": source["page"], "url": source["url"], "terms": source["terms"],
                    "licenseNote": source["licenseNote"], "includePrefixes": source.get("includePrefixes", []),
-                   "method": "local-file" if local else "https", "sha256": digest, "bytes": size, "icons": icons}
+                   "ignoredSymlinks": ignored_symlinks, "method": "local-file" if local else "https",
+                   "sha256": digest, "bytes": size, "icons": icons}
         (staged / "manifest.json").write_bytes((json.dumps(receipt, ensure_ascii=False, indent=2) + "\n").encode())
         try:
             if not folder.exists():

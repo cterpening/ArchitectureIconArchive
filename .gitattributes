@@ -6,3 +6,5 @@
 # A rendered package binds exact bytes, including the original icon assets.
 ADLC_Docs/diagrams/architecture/** -text
 diagrams/inputs/long-label/main.tf text eol=lf
+# Preserve publisher notices exactly as they appeared in their pinned ZIPs.
+notices/** -text

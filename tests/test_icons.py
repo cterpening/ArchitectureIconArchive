@@ -232,6 +232,87 @@ class IconArchiveTests(unittest.TestCase):
         self.cli("verify", "linked", success=False)
         self.cli("verify", "encrypted", success=False)
 
+    def test_declared_outside_symlink_is_never_opened_or_extracted(self):
+        name = "docs/notice.svg"
+        link = zipfile.ZipInfo(name)
+        link.create_system = 3
+        link.external_attr = (stat.S_IFLNK | 0o777) << 16
+        payload = b"synthetic-link-payload"
+        bundle = self.pack("ignored.zip", [(NETWORK, icon("blue")), (link, payload)])
+        # Keep the ZIP structure intact and invalidate only the link's stored CRC.
+        # Reading that member (including to inspect its target) would now fail.
+        data = bytearray(bundle.read_bytes())
+        data[data.index(payload)] ^= 1
+        bundle.write_bytes(data)
+        with zipfile.ZipFile(bundle) as packed:
+            with self.assertRaises(zipfile.BadZipFile):
+                packed.read(name)
+        self.source("example", "one", bundle)
+        self.sources["example"].update(includePrefixes=["services/"], ignoredSymlinks=[name])
+        self.write_catalog()
+        self.cli("fetch", "example", "--file", bundle)
+        self.assertEqual(self.cli("verify", "example")["icons"], 1)
+        self.assertEqual([row["path"] for row in self.cli("search", "example")["matches"]], [NETWORK])
+        dest = self.work / "selected"
+        self.cli("extract", "example", "--dest", dest)
+        self.assertEqual((dest / NETWORK).read_bytes(), icon("blue"))
+        self.assertFalse((dest / "docs").exists())
+        receipt = json.loads(next(self.archive.rglob("manifest.json")).read_text(encoding="utf-8"))
+        self.assertEqual(receipt["ignoredSymlinks"], [name])
+        del self.sources["example"]["ignoredSymlinks"]
+        self.write_catalog()
+        self.cli("verify", "example", success=False)
+        self.cli("fetch", "example", success=False)
+        self.source("example", "two", self.pack("next.zip", [(NETWORK, icon("green"))]))
+        self.cli("verify", "example", "--release", "one")
+
+    def test_declared_symlinks_require_exact_names_types_and_disjoint_paths(self):
+        def unix_link(name):
+            entry = zipfile.ZipInfo(name)
+            entry.create_system = 3
+            entry.external_attr = (stat.S_IFLNK | 0o777) << 16
+            return entry
+
+        link = unix_link("docs/notice.svg")
+        other = unix_link("docs/second.svg")
+        windows_link = unix_link(link.filename)
+        windows_link.create_system = 0
+        linked = (link, b"synthetic")
+        child = (link.filename + "/child.txt", b"child")
+        cases = [
+            ("no-prefixes", [], [link.filename], [linked]),
+            ("inside", ["services/", "docs/"], [link.filename], [linked]),
+            ("ancestor", ["services/", link.filename + "/"], [link.filename], [linked]),
+            ("traversal", ["services/"], ["docs/../file"], []),
+            ("directory-name", ["services/"], ["docs/"], []),
+            ("duplicate", ["services/"], [link.filename, link.filename], [linked]),
+            ("missing", ["services/"], [link.filename], []),
+            ("regular", ["services/"], [link.filename], [(link.filename, b"regular")]),
+            ("directory", ["services/"], [link.filename], [(link.filename + "/", b"")]),
+            ("non-unix", ["services/"], [link.filename], [(windows_link, b"synthetic")]),
+            ("other-link", ["services/"], [link.filename], [linked, (other, b"other")]),
+            ("link-first", ["services/"], [link.filename], [linked, child]),
+            ("link-last", ["services/"], [link.filename], [child, linked]),
+        ]
+        for issue, prefixes, ignored, entries in cases:
+            with self.subTest(issue=issue):
+                bundle = self.pack(issue + ".zip", [(NETWORK, icon("blue")), *entries])
+                self.source("example", "one", bundle)
+                self.sources["example"].update(includePrefixes=prefixes, ignoredSymlinks=ignored)
+                self.write_catalog()
+                self.cli("fetch", "example", "--file", bundle, success=False)
+                self.assertFalse((self.archive / "example/one").exists())
+
+    def test_receipts_from_before_symlink_selection_remain_verifiable(self):
+        bundle = self.pack("legacy.zip", [(NETWORK, icon("blue"))])
+        self.source("example", "one", bundle)
+        self.cli("fetch", "example", "--file", bundle)
+        path = next(self.archive.rglob("manifest.json"))
+        receipt = json.loads(path.read_text(encoding="utf-8"))
+        del receipt["ignoredSymlinks"]
+        path.write_text(json.dumps(receipt), encoding="utf-8")
+        self.assertEqual(self.cli("verify", "example")["icons"], 1)
+
 
 if __name__ == "__main__":
     unittest.main()
