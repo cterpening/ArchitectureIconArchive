@@ -1,0 +1,2001 @@
+{
+  "basis": "declared-source",
+  "coverage": [
+    {
+      "address": "azurerm_firewall.main",
+      "resourceType": "azurerm_firewall",
+      "source": {
+        "endLine": 82,
+        "line": 62,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_firewall_policy.main",
+      "resourceType": "azurerm_firewall_policy",
+      "source": {
+        "endLine": 60,
+        "line": 50,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_log_analytics_workspace.main",
+      "resourceType": "azurerm_log_analytics_workspace",
+      "source": {
+        "endLine": 8,
+        "line": 1,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "conflicting"
+    },
+    {
+      "address": "azurerm_log_analytics_workspace.main",
+      "resourceType": "azurerm_log_analytics_workspace",
+      "source": {
+        "endLine": 15,
+        "line": 6,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "conflicting"
+    },
+    {
+      "address": "azurerm_monitor_diagnostic_setting.fw",
+      "resourceType": "azurerm_monitor_diagnostic_setting",
+      "source": {
+        "endLine": 106,
+        "line": 84,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_monitor_diagnostic_setting.main",
+      "resourceType": "azurerm_monitor_diagnostic_setting",
+      "source": {
+        "endLine": 32,
+        "line": 17,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_public_ip.fw",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 39,
+        "line": 32,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_public_ip.fw_mgmt",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 48,
+        "line": 41,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_resource_group.main",
+      "resourceType": "azurerm_resource_group",
+      "source": {
+        "endLine": 19,
+        "line": 15,
+        "path": "networking/firewall-premium/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet.fw",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 23,
+        "line": 18,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet.fw_mgmt",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 30,
+        "line": 25,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_user_assigned_identity.main",
+      "resourceType": "azurerm_user_assigned_identity",
+      "source": {
+        "endLine": 26,
+        "line": 21,
+        "path": "networking/firewall-premium/main.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_virtual_network.main",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 16,
+        "line": 10,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "defaults": [
+    {
+      "default": {
+        "references": [],
+        "source": {
+          "endLine": 8,
+          "line": 8,
+          "path": "networking/firewall-premium/variables.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "dev"
+      },
+      "name": "environment",
+      "required": false,
+      "source": {
+        "endLine": 9,
+        "line": 6,
+        "path": "networking/firewall-premium/variables.tf",
+        "precision": "block"
+      }
+    },
+    {
+      "default": {
+        "references": [],
+        "source": {
+          "endLine": 3,
+          "line": 3,
+          "path": "networking/firewall-premium/variables.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "eastus2"
+      },
+      "name": "location",
+      "required": false,
+      "source": {
+        "endLine": 4,
+        "line": 1,
+        "path": "networking/firewall-premium/variables.tf",
+        "precision": "block"
+      }
+    },
+    {
+      "default": {
+        "references": [],
+        "source": {
+          "endLine": 13,
+          "line": 13,
+          "path": "networking/firewall-premium/variables.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "fwpremium"
+      },
+      "name": "workload",
+      "required": false,
+      "source": {
+        "endLine": 14,
+        "line": 11,
+        "path": "networking/firewall-premium/variables.tf",
+        "precision": "block"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "duplicate-declaration",
+      "relatedSources": [
+        {
+          "endLine": 15,
+          "line": 6,
+          "path": "networking/firewall-premium/monitoring.tf",
+          "precision": "block"
+        }
+      ],
+      "severity": "error",
+      "source": {
+        "endLine": 8,
+        "line": 1,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "subject": "azurerm_log_analytics_workspace.main"
+    },
+    {
+      "code": "undeclared-reference",
+      "relatedSources": [],
+      "severity": "error",
+      "source": {
+        "endLine": 9,
+        "line": 9,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "subject": "local.environment"
+    },
+    {
+      "code": "undeclared-reference",
+      "relatedSources": [],
+      "severity": "error",
+      "source": {
+        "endLine": 20,
+        "line": 20,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "subject": "local.environment"
+    }
+  ],
+  "engine": "terraform",
+  "locals": [
+    {
+      "name": "local.fw_mgmt_subnet",
+      "value": {
+        "references": [],
+        "source": {
+          "endLine": 7,
+          "line": 7,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "AzureFirewallManagementSubnet"
+      }
+    },
+    {
+      "name": "local.fw_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 10,
+          "line": 10,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.fw_policy_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 11,
+          "line": 11,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.fw_subnet",
+      "value": {
+        "references": [],
+        "source": {
+          "endLine": 6,
+          "line": 6,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "AzureFirewallSubnet"
+      }
+    },
+    {
+      "name": "local.pip_mgmt_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 9,
+          "line": 9,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.pip_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 8,
+          "line": 8,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.resource_group_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 4,
+          "line": 4,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.vnet_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment, var.workload",
+        "references": [
+          "var.environment",
+          "var.workload"
+        ],
+        "source": {
+          "endLine": 5,
+          "line": 5,
+          "path": "networking/firewall-premium/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    }
+  ],
+  "modules": [],
+  "relationships": [
+    {
+      "detailId": "",
+      "from": "azurerm_public_ip.fw",
+      "id": "edge.060bb81e98d1a92b1b0b",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 35,
+        "line": 35,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_public_ip.fw"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_subnet.fw_mgmt",
+      "id": "edge.09ba34e13a73b3a942cb",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 27,
+        "line": 27,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_subnet.fw_mgmt"
+    },
+    {
+      "detailId": "detail.1db7910990b3f53e2888",
+      "from": "azurerm_firewall.main",
+      "id": "edge.0e554e02e53afed3a5f5",
+      "kind": "management-public-ip-reference",
+      "source": {
+        "endLine": 80,
+        "line": 80,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_public_ip.fw_mgmt",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_firewall.main",
+      "id": "edge.13c4ddb71e9f0b979c88",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 65,
+        "line": 65,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.main",
+      "id": "edge.70d2f6d6969d8c628be4",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 13,
+        "line": 13,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_virtual_network.main"
+    },
+    {
+      "detailId": "detail.f4a6491ad99b7a8eb584",
+      "from": "azurerm_firewall.main",
+      "id": "edge.81706a9ffe4ad3945174",
+      "kind": "public-ip-reference",
+      "source": {
+        "endLine": 74,
+        "line": 74,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_public_ip.fw",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.main",
+      "id": "edge.8bee56db2b207de5ef6c",
+      "kind": "contains",
+      "source": {
+        "endLine": 23,
+        "line": 18,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.fw",
+      "via": "azurerm_subnet.fw"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_public_ip.fw_mgmt",
+      "id": "edge.aa5d8e7e1135789e624c",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 44,
+        "line": 44,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_public_ip.fw_mgmt"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_subnet.fw",
+      "id": "edge.cacf38eea16935d1c5b7",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 20,
+        "line": 20,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_subnet.fw"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.main",
+      "id": "edge.d1ffbee2eb45f4f50b7d",
+      "kind": "contains",
+      "source": {
+        "endLine": 30,
+        "line": 25,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.fw_mgmt",
+      "via": "azurerm_subnet.fw_mgmt"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_firewall.main",
+      "id": "edge.e1948e92240e57118452",
+      "kind": "firewall-policy-attachment",
+      "source": {
+        "endLine": 68,
+        "line": 68,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_firewall_policy.main",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "detail.f4a6491ad99b7a8eb584",
+      "from": "azurerm_firewall.main",
+      "id": "edge.ea9d95b478089ee23fef",
+      "kind": "configured-subnet",
+      "source": {
+        "endLine": 73,
+        "line": 73,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.fw",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "detail.1db7910990b3f53e2888",
+      "from": "azurerm_firewall.main",
+      "id": "edge.ef74bc83f38be48379e9",
+      "kind": "configured-management-subnet",
+      "source": {
+        "endLine": 79,
+        "line": 79,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.fw_mgmt",
+      "via": "azurerm_firewall.main"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_firewall_policy.main",
+      "id": "edge.fc55d31af005eaec6324",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 52,
+        "line": 52,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_firewall_policy.main"
+    }
+  ],
+  "resources": [
+    {
+      "address": "azurerm_firewall.main",
+      "blocks": [
+        {
+          "children": [],
+          "id": "detail.f4a6491ad99b7a8eb584",
+          "kind": "ip_configuration",
+          "source": {
+            "endLine": 75,
+            "line": 71,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "values": {
+            "name": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 72,
+                    "line": 72,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 72,
+                "line": 72,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "primary"
+            },
+            "public_ip_address_id": {
+              "display": "azurerm_public_ip.fw.id",
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 74,
+                    "line": 74,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  },
+                  {
+                    "endLine": 39,
+                    "line": 32,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "source-reference"
+              },
+              "references": [
+                "azurerm_public_ip.fw"
+              ],
+              "source": {
+                "endLine": 74,
+                "line": 74,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "expression"
+            },
+            "subnet_id": {
+              "display": "azurerm_subnet.fw.id",
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 73,
+                    "line": 73,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  },
+                  {
+                    "endLine": 23,
+                    "line": 18,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "source-reference"
+              },
+              "references": [
+                "azurerm_subnet.fw"
+              ],
+              "source": {
+                "endLine": 73,
+                "line": 73,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "expression"
+            }
+          }
+        },
+        {
+          "children": [],
+          "id": "detail.1db7910990b3f53e2888",
+          "kind": "management_ip_configuration",
+          "source": {
+            "endLine": 81,
+            "line": 77,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "values": {
+            "name": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 78,
+                    "line": 78,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 78,
+                "line": 78,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "management"
+            },
+            "public_ip_address_id": {
+              "display": "azurerm_public_ip.fw_mgmt.id",
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 80,
+                    "line": 80,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  },
+                  {
+                    "endLine": 48,
+                    "line": 41,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "source-reference"
+              },
+              "references": [
+                "azurerm_public_ip.fw_mgmt"
+              ],
+              "source": {
+                "endLine": 80,
+                "line": 80,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "expression"
+            },
+            "subnet_id": {
+              "display": "azurerm_subnet.fw_mgmt.id",
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 79,
+                    "line": 79,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  },
+                  {
+                    "endLine": 30,
+                    "line": 25,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "source-reference"
+              },
+              "references": [
+                "azurerm_subnet.fw_mgmt"
+              ],
+              "source": {
+                "endLine": 79,
+                "line": 79,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "expression"
+            }
+          }
+        }
+      ],
+      "detailProfile": {
+        "id": "azure-firewall",
+        "version": "1.0.0"
+      },
+      "dynamicBlocks": [],
+      "id": "node.68c65b5b77a5362951f0",
+      "localName": "main",
+      "resourceType": "azurerm_firewall",
+      "role": "firewall",
+      "source": {
+        "endLine": 82,
+        "line": 62,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Azure Firewall",
+      "values": {
+        "firewall_policy_id": {
+          "display": "azurerm_firewall_policy.main.id",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 68,
+                "line": 68,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 60,
+                "line": 50,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_firewall_policy.main"
+          ],
+          "source": {
+            "endLine": 68,
+            "line": 68,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 64,
+                "line": 64,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 64,
+            "line": 64,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.fw_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 63,
+                "line": 63,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 10,
+                "line": 10,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.fw_name"
+          ],
+          "source": {
+            "endLine": 63,
+            "line": 63,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 65,
+                "line": 65,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 65,
+            "line": 65,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "sku_name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 66,
+                "line": 66,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 66,
+            "line": 66,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "AZFW_VNet"
+        },
+        "sku_tier": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 67,
+                "line": 67,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 67,
+            "line": 67,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Premium"
+        }
+      }
+    },
+    {
+      "address": "azurerm_firewall_policy.main",
+      "blocks": [
+        {
+          "children": [],
+          "id": "detail.40446b7df754975788b5",
+          "kind": "intrusion_detection",
+          "source": {
+            "endLine": 59,
+            "line": 57,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "values": {
+            "mode": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 58,
+                    "line": 58,
+                    "path": "networking/firewall-premium/firewall.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 58,
+                "line": 58,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "Alert"
+            }
+          }
+        }
+      ],
+      "detailProfile": {
+        "id": "azure-firewall",
+        "version": "1.0.0"
+      },
+      "dynamicBlocks": [],
+      "id": "node.16160b596c7affec92e6",
+      "localName": "main",
+      "resourceType": "azurerm_firewall_policy",
+      "role": "policy",
+      "source": {
+        "endLine": 60,
+        "line": 50,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Firewall policy",
+      "values": {
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 53,
+                "line": 53,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 53,
+            "line": 53,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.fw_policy_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 51,
+                "line": 51,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 11,
+                "line": 11,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.fw_policy_name"
+          ],
+          "source": {
+            "endLine": 51,
+            "line": 51,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 52,
+                "line": 52,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 52,
+            "line": 52,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "sku": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 54,
+                "line": 54,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 54,
+            "line": 54,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Premium"
+        }
+      }
+    },
+    {
+      "address": "azurerm_public_ip.fw",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.f5cbb7e929e797ba798e",
+      "localName": "fw",
+      "resourceType": "azurerm_public_ip",
+      "role": "public",
+      "source": {
+        "endLine": 39,
+        "line": 32,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Public IP",
+      "values": {
+        "allocation_method": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 36,
+                "line": 36,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 36,
+            "line": 36,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Static"
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 34,
+                "line": 34,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 34,
+            "line": 34,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.pip_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 33,
+                "line": 33,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 8,
+                "line": 8,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.pip_name"
+          ],
+          "source": {
+            "endLine": 33,
+            "line": 33,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 35,
+                "line": 35,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 35,
+            "line": 35,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "sku": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 37,
+                "line": 37,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 37,
+            "line": 37,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Standard"
+        }
+      }
+    },
+    {
+      "address": "azurerm_public_ip.fw_mgmt",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.e7990975dcd9304927a4",
+      "localName": "fw_mgmt",
+      "resourceType": "azurerm_public_ip",
+      "role": "public",
+      "source": {
+        "endLine": 48,
+        "line": 41,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Public IP",
+      "values": {
+        "allocation_method": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 45,
+                "line": 45,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 45,
+            "line": 45,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Static"
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 43,
+                "line": 43,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 43,
+            "line": 43,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.pip_mgmt_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 42,
+                "line": 42,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 9,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.pip_mgmt_name"
+          ],
+          "source": {
+            "endLine": 42,
+            "line": 42,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 44,
+                "line": 44,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 44,
+            "line": 44,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "sku": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 46,
+                "line": 46,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 46,
+            "line": 46,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Standard"
+        }
+      }
+    },
+    {
+      "address": "azurerm_resource_group.main",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.add1bb86a247854d4d52",
+      "localName": "main",
+      "resourceType": "azurerm_resource_group",
+      "role": "scope",
+      "source": {
+        "endLine": 19,
+        "line": 15,
+        "path": "networking/firewall-premium/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Resource group",
+      "values": {
+        "location": {
+          "display": "var.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 17,
+                "line": 17,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 4,
+                "line": 1,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 3,
+                "line": 3,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "input-default",
+            "value": "eastus2"
+          },
+          "references": [
+            "var.location"
+          ],
+          "source": {
+            "endLine": 17,
+            "line": 17,
+            "path": "networking/firewall-premium/main.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.resource_group_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 16,
+                "line": 16,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 4,
+                "line": 4,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.resource_group_name"
+          ],
+          "source": {
+            "endLine": 16,
+            "line": 16,
+            "path": "networking/firewall-premium/main.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_subnet.fw",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.9ca135be5cf90b9ff1bc",
+      "localName": "fw",
+      "resourceType": "azurerm_subnet",
+      "role": "subnet",
+      "source": {
+        "endLine": 23,
+        "line": 18,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Subnet",
+      "values": {
+        "address_prefixes": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 22,
+                "line": 22,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 22,
+            "line": 22,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.0.1.0/26"
+          ]
+        },
+        "name": {
+          "display": "local.fw_subnet",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 19,
+                "line": 19,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 6,
+                "line": 6,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "resolved-local",
+            "value": "AzureFirewallSubnet"
+          },
+          "references": [
+            "local.fw_subnet"
+          ],
+          "source": {
+            "endLine": 19,
+            "line": 19,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 20,
+                "line": 20,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 20,
+            "line": 20,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "virtual_network_name": {
+          "display": "azurerm_virtual_network.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 21,
+                "line": 21,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 16,
+                "line": 10,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_virtual_network.main"
+          ],
+          "source": {
+            "endLine": 21,
+            "line": 21,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_subnet.fw_mgmt",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.0e3cc96a4290a39ec24a",
+      "localName": "fw_mgmt",
+      "resourceType": "azurerm_subnet",
+      "role": "subnet",
+      "source": {
+        "endLine": 30,
+        "line": 25,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Subnet",
+      "values": {
+        "address_prefixes": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 29,
+                "line": 29,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 29,
+            "line": 29,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.0.2.0/26"
+          ]
+        },
+        "name": {
+          "display": "local.fw_mgmt_subnet",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 26,
+                "line": 26,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 7,
+                "line": 7,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "resolved-local",
+            "value": "AzureFirewallManagementSubnet"
+          },
+          "references": [
+            "local.fw_mgmt_subnet"
+          ],
+          "source": {
+            "endLine": 26,
+            "line": 26,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 27,
+                "line": 27,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 27,
+            "line": 27,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "virtual_network_name": {
+          "display": "azurerm_virtual_network.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 28,
+                "line": 28,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 16,
+                "line": 10,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_virtual_network.main"
+          ],
+          "source": {
+            "endLine": 28,
+            "line": 28,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_virtual_network.main",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.b431783e70dc043b6351",
+      "localName": "main",
+      "resourceType": "azurerm_virtual_network",
+      "role": "network",
+      "source": {
+        "endLine": 16,
+        "line": 10,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Virtual network",
+      "values": {
+        "address_space": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 14,
+                "line": 14,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 14,
+            "line": 14,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.0.0.0/16"
+          ]
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 12,
+                "line": 12,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 12,
+            "line": 12,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.vnet_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 11,
+                "line": 11,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 5,
+                "line": 5,
+                "path": "networking/firewall-premium/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 6,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 14,
+                "line": 11,
+                "path": "networking/firewall-premium/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.vnet_name"
+          ],
+          "source": {
+            "endLine": 11,
+            "line": 11,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 13,
+                "line": 13,
+                "path": "networking/firewall-premium/firewall.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 15,
+                "path": "networking/firewall-premium/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 13,
+            "line": 13,
+            "path": "networking/firewall-premium/firewall.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    }
+  ],
+  "sourceDirectory": "networking/firewall-premium",
+  "status": "diagnostic-draft",
+  "version": "1.1.0"
+}

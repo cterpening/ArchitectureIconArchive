@@ -1,0 +1,11 @@
+{
+  "options": {
+    "allowDiagnosticDraft": false,
+    "engine": "terraform",
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "referenceUrl": null,
+    "sourceDirectory": "fixtures/azure-iac-accuracy/tenant-neutral",
+    "title": "Route association"
+  },
+  "version": "2.6.0"
+}

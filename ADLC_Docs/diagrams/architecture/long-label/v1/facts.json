@@ -1,0 +1,67 @@
+{
+  "basis": "declared-source",
+  "coverage": [
+    {
+      "address": "azurerm_virtual_network.WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 1,
+        "line": 1,
+        "path": "diagrams/inputs/long-label/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "defaults": [],
+  "diagnostics": [],
+  "engine": "terraform",
+  "locals": [],
+  "modules": [],
+  "relationships": [],
+  "resources": [
+    {
+      "address": "azurerm_virtual_network.WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.293101b3c8f655552144",
+      "localName": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "resourceType": "azurerm_virtual_network",
+      "role": "network",
+      "source": {
+        "endLine": 1,
+        "line": 1,
+        "path": "diagrams/inputs/long-label/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Virtual network",
+      "values": {
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 1,
+                "line": 1,
+                "path": "diagrams/inputs/long-label/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 1,
+            "line": 1,
+            "path": "diagrams/inputs/long-label/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "wide"
+        }
+      }
+    }
+  ],
+  "sourceDirectory": "diagrams/inputs/long-label",
+  "status": "source-qualified-draft",
+  "version": "1.1.0"
+}

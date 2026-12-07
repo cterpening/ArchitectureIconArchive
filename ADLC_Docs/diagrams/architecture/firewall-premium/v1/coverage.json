@@ -1,0 +1,218 @@
+{
+  "declarations": [
+    {
+      "address": "azurerm_firewall.main",
+      "resourceType": "azurerm_firewall",
+      "source": {
+        "endLine": 82,
+        "line": 62,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_firewall_policy.main",
+      "resourceType": "azurerm_firewall_policy",
+      "source": {
+        "endLine": 60,
+        "line": 50,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_log_analytics_workspace.main",
+      "resourceType": "azurerm_log_analytics_workspace",
+      "source": {
+        "endLine": 8,
+        "line": 1,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "conflicting"
+    },
+    {
+      "address": "azurerm_log_analytics_workspace.main",
+      "resourceType": "azurerm_log_analytics_workspace",
+      "source": {
+        "endLine": 15,
+        "line": 6,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "conflicting"
+    },
+    {
+      "address": "azurerm_monitor_diagnostic_setting.fw",
+      "resourceType": "azurerm_monitor_diagnostic_setting",
+      "source": {
+        "endLine": 106,
+        "line": 84,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_monitor_diagnostic_setting.main",
+      "resourceType": "azurerm_monitor_diagnostic_setting",
+      "source": {
+        "endLine": 32,
+        "line": 17,
+        "path": "networking/firewall-premium/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_public_ip.fw",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 39,
+        "line": 32,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_public_ip.fw_mgmt",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 48,
+        "line": 41,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_resource_group.main",
+      "resourceType": "azurerm_resource_group",
+      "source": {
+        "endLine": 19,
+        "line": 15,
+        "path": "networking/firewall-premium/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet.fw",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 23,
+        "line": 18,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet.fw_mgmt",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 30,
+        "line": 25,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_user_assigned_identity.main",
+      "resourceType": "azurerm_user_assigned_identity",
+      "source": {
+        "endLine": 26,
+        "line": 21,
+        "path": "networking/firewall-premium/main.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_virtual_network.main",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 16,
+        "line": 10,
+        "path": "networking/firewall-premium/firewall.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "modules": [],
+  "views": [
+    {
+      "edgeIds": [
+        "edge.e1948e92240e57118452",
+        "edge.ea9d95b478089ee23fef",
+        "edge.ef74bc83f38be48379e9"
+      ],
+      "nodeIds": [
+        "node.0e3cc96a4290a39ec24a",
+        "node.16160b596c7affec92e6",
+        "node.68c65b5b77a5362951f0",
+        "node.9ca135be5cf90b9ff1bc",
+        "node.b431783e70dc043b6351"
+      ],
+      "omittedEdgeIds": [
+        "edge.060bb81e98d1a92b1b0b",
+        "edge.09ba34e13a73b3a942cb",
+        "edge.0e554e02e53afed3a5f5",
+        "edge.13c4ddb71e9f0b979c88",
+        "edge.70d2f6d6969d8c628be4",
+        "edge.81706a9ffe4ad3945174",
+        "edge.8bee56db2b207de5ef6c",
+        "edge.aa5d8e7e1135789e624c",
+        "edge.cacf38eea16935d1c5b7",
+        "edge.d1ffbee2eb45f4f50b7d",
+        "edge.fc55d31af005eaec6324"
+      ],
+      "omittedNodeIds": [
+        "node.add1bb86a247854d4d52",
+        "node.e7990975dcd9304927a4",
+        "node.f5cbb7e929e797ba798e"
+      ],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "overview"
+    },
+    {
+      "edgeIds": [
+        "edge.0e554e02e53afed3a5f5",
+        "edge.81706a9ffe4ad3945174",
+        "edge.e1948e92240e57118452",
+        "edge.ea9d95b478089ee23fef",
+        "edge.ef74bc83f38be48379e9"
+      ],
+      "nodeIds": [
+        "node.0e3cc96a4290a39ec24a",
+        "node.16160b596c7affec92e6",
+        "node.68c65b5b77a5362951f0",
+        "node.9ca135be5cf90b9ff1bc",
+        "node.b431783e70dc043b6351",
+        "node.e7990975dcd9304927a4",
+        "node.f5cbb7e929e797ba798e"
+      ],
+      "omittedEdgeIds": [
+        "edge.060bb81e98d1a92b1b0b",
+        "edge.09ba34e13a73b3a942cb",
+        "edge.13c4ddb71e9f0b979c88",
+        "edge.70d2f6d6969d8c628be4",
+        "edge.8bee56db2b207de5ef6c",
+        "edge.aa5d8e7e1135789e624c",
+        "edge.cacf38eea16935d1c5b7",
+        "edge.d1ffbee2eb45f4f50b7d",
+        "edge.fc55d31af005eaec6324"
+      ],
+      "omittedNodeIds": [
+        "node.add1bb86a247854d4d52"
+      ],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "network-connectivity"
+    }
+  ]
+}

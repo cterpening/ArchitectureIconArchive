@@ -1,0 +1,10 @@
+{
+  "iconMap": {
+    "azurerm_virtual_network": {
+      "path": "assets/icons/64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d.svg",
+      "sha256": "64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d",
+      "sourcePath": "Azure_Public_Service_Icons/Icons/networking/10061-icon-service-Virtual-Networks.svg"
+    }
+  },
+  "version": "1.0.0"
+}

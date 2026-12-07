@@ -1,0 +1,28 @@
+{
+  "sourceDirectory": "diagrams/inputs/long-label",
+  "version": "1.0.0",
+  "views": {
+    "network-connectivity": {
+      "mode": "automatic",
+      "positions": {
+        "node.293101b3c8f655552144": [
+          60,
+          160,
+          240,
+          100
+        ]
+      }
+    },
+    "overview": {
+      "mode": "automatic",
+      "positions": {
+        "node.293101b3c8f655552144": [
+          60,
+          160,
+          240,
+          100
+        ]
+      }
+    }
+  }
+}

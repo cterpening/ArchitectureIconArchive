@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "iconMap": {
+    "azurerm_firewall": "Azure_Public_Service_Icons/Icons/networking/10084-icon-service-Firewalls.svg",
+    "azurerm_firewall_policy": "Azure_Public_Service_Icons/Icons/networking/00272-icon-service-Azure-Firewall-Policy.svg",
+    "azurerm_public_ip": "Azure_Public_Service_Icons/Icons/networking/10069-icon-service-Public-IP-Addresses.svg",
+    "azurerm_route_table": "Azure_Public_Service_Icons/Icons/networking/10082-icon-service-Route-Tables.svg",
+    "azurerm_subnet": "Azure_Public_Service_Icons/Icons/networking/02742-icon-service-Subnet.svg",
+    "azurerm_virtual_network": "Azure_Public_Service_Icons/Icons/networking/10061-icon-service-Virtual-Networks.svg"
+  },
+  "sha256": {
+    "azurerm_firewall": "154c416cc15b95b7c6c1ab61a5ecb33f14845197b7d163bd9dc6f1968c14be1e",
+    "azurerm_firewall_policy": "6a42c15570ee4715c73a44e47f451f4c3ebb6db197862a54da0802700a5a99c9",
+    "azurerm_public_ip": "549fbcf643129dd913c8aa3424a51beb6b718c412ac4c7963214f00ef839c50b",
+    "azurerm_route_table": "17ba16b418d7110c555190e7265eb5441b5058132727fb83df57f6384bc0db22",
+    "azurerm_subnet": "f36f20495639268f84b6ab101949b630fc89923ed7e1b4c6242dbcca933e0e15",
+    "azurerm_virtual_network": "64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d"
+  }
+}

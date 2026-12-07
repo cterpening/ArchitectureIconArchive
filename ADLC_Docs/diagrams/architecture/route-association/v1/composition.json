@@ -1,0 +1,58 @@
+{
+  "sourceDirectory": "fixtures/azure-iac-accuracy/tenant-neutral",
+  "version": "1.0.0",
+  "views": {
+    "network-connectivity": {
+      "mode": "automatic",
+      "positions": {
+        "node.bfc0652ab21e04872952": [
+          60,
+          160,
+          240,
+          100
+        ],
+        "node.e6e9f44fa36510de50fc": [
+          60,
+          310,
+          240,
+          100
+        ],
+        "node.ef1626e885e903e2f1f7": [
+          740,
+          160,
+          240,
+          100
+        ],
+        "node.f955bb88d6ded4a17282": [
+          400,
+          160,
+          240,
+          100
+        ]
+      }
+    },
+    "overview": {
+      "mode": "automatic",
+      "positions": {
+        "node.bfc0652ab21e04872952": [
+          60,
+          160,
+          240,
+          100
+        ],
+        "node.e6e9f44fa36510de50fc": [
+          60,
+          310,
+          240,
+          100
+        ],
+        "node.ef1626e885e903e2f1f7": [
+          400,
+          160,
+          240,
+          100
+        ]
+      }
+    }
+  }
+}

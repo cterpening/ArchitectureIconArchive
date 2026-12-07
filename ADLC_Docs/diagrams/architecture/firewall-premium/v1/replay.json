@@ -1,0 +1,11 @@
+{
+  "options": {
+    "allowDiagnosticDraft": true,
+    "engine": "terraform",
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "referenceUrl": null,
+    "sourceDirectory": "networking/firewall-premium",
+    "title": "Firewall Premium"
+  },
+  "version": "2.6.0"
+}

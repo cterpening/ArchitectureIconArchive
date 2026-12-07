@@ -1,0 +1,45 @@
+{
+  "basis": "declared-source",
+  "cloudValidation": "not-run",
+  "compositionChanges": [],
+  "files": {
+    "README.md": "4c3c34a5f90487b175a7f27aa7049e10ad69d9e85fdd990ab305d835ed26e593",
+    "architecture.drawio": "d2957af1ce9aff5d71d6f0adf41c05c5913fc64d7dc960d2fa236cd9fad0c5f8",
+    "assets/icons/64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d.svg": "64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d",
+    "composition.json": "5eca43da565a1cb4f4b3ff251a934f81210f2426ff89e5cba4a6322c14705ea2",
+    "coverage.json": "c459ae30c70b9dd6f1cf7bf6138eab99596cf1749ee2aea85f90053e750a49c3",
+    "facts.json": "0447fd1589e4ee1b1570c6d91b035f8747343c6f96dcbdb2b9803ebd3660ee65",
+    "icon-manifest.json": "7e489a6cd1c6b485a0a05aefbc1d4b860db263b708b301183557c934cbad0bf9",
+    "index.html": "9a15f7b4d96a15bbd6a7317f3519f84880b225877b939960c46e0e96cdf346ed",
+    "model.json": "c050e32351e6b15adad02a782516c30fbf41f09bf118eed05b4dc47bbbbdaab4",
+    "network-connectivity.model.json": "84fa95ec52b52374a07194cafdf966d135fd57f15ddbc45e92a6b6c6c97eab06",
+    "network-connectivity.svg": "18a3320be5dfbba237e381ffee0e61d01cc8ead1f7eedda54fc86ac5473f5f13",
+    "overview.model.json": "6483e8f580ed5f5c9285c2b94dc195762953774d7decb81ad88f448a92a4de9d",
+    "overview.svg": "5a2a0f8457418866377307b8f3c347a8560220ccac3bc0bcd8ef11328e4ab2fe",
+    "replay.json": "6e5b5cf295c862dccd81497a015eaa93dd58cb8422f5aee0101b61277b8341a7",
+    "source-manifest.json": "04234cc6a5c3e13e80e2411fb4105848d8a0fb267c5edd896aa6e7ef913b800e"
+  },
+  "graphContract": "passed",
+  "icons": {
+    "embeddedAssets": 1,
+    "mappedTypes": [
+      "azurerm_virtual_network"
+    ],
+    "status": "complete"
+  },
+  "limitations": [
+    "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+    "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+    "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+    "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+  ],
+  "presentationGraphRecords": "passed",
+  "providerValidation": "not-run",
+  "relationships": 0,
+  "resources": 1,
+  "routesAvoidCards": "passed",
+  "sourceErrors": 0,
+  "status": "source-qualified-draft",
+  "version": "2.6.0",
+  "visualReview": "required"
+}

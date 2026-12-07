@@ -1,0 +1,88 @@
+{
+  "sourceDirectory": "networking/firewall-premium",
+  "version": "1.0.0",
+  "views": {
+    "network-connectivity": {
+      "mode": "automatic",
+      "positions": {
+        "node.0e3cc96a4290a39ec24a": [
+          60,
+          460,
+          240,
+          100
+        ],
+        "node.16160b596c7affec92e6": [
+          740,
+          160,
+          240,
+          100
+        ],
+        "node.68c65b5b77a5362951f0": [
+          400,
+          160,
+          240,
+          100
+        ],
+        "node.9ca135be5cf90b9ff1bc": [
+          60,
+          310,
+          240,
+          100
+        ],
+        "node.b431783e70dc043b6351": [
+          60,
+          160,
+          240,
+          100
+        ],
+        "node.e7990975dcd9304927a4": [
+          400,
+          460,
+          240,
+          100
+        ],
+        "node.f5cbb7e929e797ba798e": [
+          400,
+          310,
+          240,
+          100
+        ]
+      }
+    },
+    "overview": {
+      "mode": "automatic",
+      "positions": {
+        "node.0e3cc96a4290a39ec24a": [
+          60,
+          460,
+          240,
+          100
+        ],
+        "node.16160b596c7affec92e6": [
+          740,
+          160,
+          240,
+          100
+        ],
+        "node.68c65b5b77a5362951f0": [
+          400,
+          160,
+          240,
+          100
+        ],
+        "node.9ca135be5cf90b9ff1bc": [
+          60,
+          310,
+          240,
+          100
+        ],
+        "node.b431783e70dc043b6351": [
+          60,
+          160,
+          240,
+          100
+        ]
+      }
+    }
+  }
+}

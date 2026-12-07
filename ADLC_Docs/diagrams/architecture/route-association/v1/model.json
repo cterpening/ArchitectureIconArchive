@@ -1,0 +1,175 @@
+{
+  "$schema": "docs/schemas/evidence-diagram-model.schema.json",
+  "contractVersion": "1.0.0",
+  "diagramId": "diagram.142a58499a28604495cb",
+  "edges": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:23"
+      ],
+      "from": "node.e6e9f44fa36510de50fc",
+      "id": "edge.eac543a1d696480544a9",
+      "label": "Route table association",
+      "riskRefs": [],
+      "to": "node.ef1626e885e903e2f1f7",
+      "type": "subnet-route-table-association"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:6"
+      ],
+      "from": "node.bfc0652ab21e04872952",
+      "id": "edge.f5a0781059ed7edb49eb",
+      "label": "contains",
+      "riskRefs": [],
+      "to": "node.e6e9f44fa36510de50fc",
+      "type": "contains"
+    }
+  ],
+  "groups": [],
+  "kind": "network-topology",
+  "layout": {
+    "direction": "LR",
+    "maxNodes": 200,
+    "mode": "grid"
+  },
+  "limitations": [
+    "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+    "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+    "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+    "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+  ],
+  "nodes": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:26"
+      ],
+      "groupId": null,
+      "id": "node.f955bb88d6ded4a17282",
+      "label": "standby",
+      "metadata": {
+        "address": "azurerm_public_ip.standby",
+        "evidenceKind": "declared-source",
+        "role": "public",
+        "typeLabel": "Public IP"
+      },
+      "riskRefs": [],
+      "type": "azurerm_public_ip"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:12"
+      ],
+      "groupId": null,
+      "id": "node.ef1626e885e903e2f1f7",
+      "label": "first",
+      "metadata": {
+        "address": "azurerm_route_table.first",
+        "evidenceKind": "declared-source",
+        "role": "control",
+        "typeLabel": "Route table"
+      },
+      "riskRefs": [],
+      "type": "azurerm_route_table"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:6"
+      ],
+      "groupId": null,
+      "id": "node.e6e9f44fa36510de50fc",
+      "label": "queue",
+      "metadata": {
+        "address": "azurerm_subnet.queue",
+        "evidenceKind": "declared-source",
+        "role": "subnet",
+        "typeLabel": "Subnet"
+      },
+      "riskRefs": [],
+      "type": "azurerm_subnet"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:21"
+      ],
+      "groupId": null,
+      "id": "node.35ff908db0ab7aff3e57",
+      "label": "queue",
+      "metadata": {
+        "address": "azurerm_subnet_route_table_association.queue",
+        "evidenceKind": "declared-source",
+        "role": "association",
+        "typeLabel": "Subnet route association"
+      },
+      "riskRefs": [],
+      "type": "azurerm_subnet_route_table_association"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:1"
+      ],
+      "groupId": null,
+      "id": "node.bfc0652ab21e04872952",
+      "label": "dispatch",
+      "metadata": {
+        "address": "azurerm_virtual_network.dispatch",
+        "evidenceKind": "declared-source",
+        "role": "network",
+        "typeLabel": "Virtual network"
+      },
+      "riskRefs": [],
+      "type": "azurerm_virtual_network"
+    }
+  ],
+  "outputs": {
+    "authoritativeFormat": "json",
+    "companions": [
+      "drawio",
+      "svg",
+      "html"
+    ]
+  },
+  "provenance": {
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "generator": "architecture-views/2.6.0",
+    "inputRefs": [
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:1",
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:12",
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:21",
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:23",
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:26",
+      "fixtures/azure-iac-accuracy/tenant-neutral/main.tf:6"
+    ],
+    "sourceKinds": [
+      "iac"
+    ]
+  },
+  "review": {
+    "decisionRef": null,
+    "reviewedAtUtc": null,
+    "reviewerRole": null,
+    "status": "generated-unreviewed"
+  },
+  "scope": {
+    "abstraction": "infrastructure",
+    "applicability": "applicable",
+    "evidenceGaps": [
+      "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+      "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+      "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+      "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+    ],
+    "reasons": [
+      "Azure network declarations"
+    ],
+    "targetRef": "fixtures/azure-iac-accuracy/tenant-neutral"
+  },
+  "title": "Route association"
+}

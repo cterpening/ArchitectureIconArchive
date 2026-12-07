@@ -1,0 +1,44 @@
+{
+  "toolkit": {
+    "repository": "https://github.com/cterpening/AgenticDevelopment",
+    "revision": "af8b41e6c67fd5d384753fd2b9ce68efbfa85a73"
+  },
+  "corpus": {
+    "repository": "https://github.com/cterpening/AzureArchitecture",
+    "revision": "050fc927985c39d117d3ad1f7b8079c29f1642e6"
+  },
+  "generatedAtUtc": "2026-12-07T12:00:00Z",
+  "cases": [
+    {
+      "id": "firewall-premium",
+      "title": "Firewall Premium",
+      "source": "corpus",
+      "module": "networking/firewall-premium",
+      "oracle": "FIREWALL",
+      "description": "Follow the firewall’s policy attachment and its two subnet connections. The engineering sheet also shows its two public IP references."
+    },
+    {
+      "id": "vpn-gateway",
+      "title": "VPN Gateway",
+      "source": "corpus",
+      "module": "networking/vpn-gateway",
+      "oracle": "GATEWAY",
+      "description": "The virtual network and gateway subnet appear in both sheets. The public IP appears on the engineering sheet. The gateway declaration itself is outside the renderer’s supported resource types."
+    },
+    {
+      "id": "route-association",
+      "title": "Route association",
+      "source": "toolkit",
+      "module": "fixtures/azure-iac-accuracy/tenant-neutral",
+      "oracle": "PORTABLE",
+      "description": "The subnet connects to its declared route table. This is the baseline for the route retargeting and layout-preservation check."
+    },
+    {
+      "id": "long-label",
+      "title": "Long-label check",
+      "source": "local",
+      "module": "diagrams/inputs/long-label",
+      "description": "A virtual network with a 36-character resource identifier exercises label fit alongside the service icon."
+    }
+  ]
+}

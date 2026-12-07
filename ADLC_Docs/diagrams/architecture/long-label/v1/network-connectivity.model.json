@@ -1,0 +1,87 @@
+{
+  "$schema": "docs/schemas/evidence-diagram-model.schema.json",
+  "contractVersion": "1.0.0",
+  "diagramId": "diagram.cbe185231711aa6f0965.network-connectivity",
+  "edges": [],
+  "groups": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "diagrams/inputs/long-label/main.tf:1"
+      ],
+      "id": "group.df6e85e83c8cf90bf721",
+      "label": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW · VNet declarations",
+      "type": "network"
+    }
+  ],
+  "kind": "network-topology",
+  "layout": {
+    "direction": "LR",
+    "maxNodes": 200,
+    "mode": "grid"
+  },
+  "limitations": [
+    "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+    "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+    "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+    "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+  ],
+  "nodes": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "diagrams/inputs/long-label/main.tf:1"
+      ],
+      "groupId": "group.df6e85e83c8cf90bf721",
+      "id": "node.293101b3c8f655552144",
+      "label": "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "metadata": {
+        "address": "azurerm_virtual_network.WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+        "evidenceKind": "declared-source",
+        "role": "network",
+        "typeLabel": "Virtual network"
+      },
+      "riskRefs": [],
+      "type": "azurerm_virtual_network"
+    }
+  ],
+  "outputs": {
+    "authoritativeFormat": "json",
+    "companions": [
+      "drawio",
+      "svg",
+      "html"
+    ]
+  },
+  "provenance": {
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "generator": "architecture-views/2.6.0",
+    "inputRefs": [
+      "diagrams/inputs/long-label/main.tf:1"
+    ],
+    "sourceKinds": [
+      "iac"
+    ]
+  },
+  "review": {
+    "decisionRef": null,
+    "reviewedAtUtc": null,
+    "reviewerRole": null,
+    "status": "generated-unreviewed"
+  },
+  "scope": {
+    "abstraction": "infrastructure",
+    "applicability": "applicable",
+    "evidenceGaps": [
+      "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+      "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+      "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+      "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+    ],
+    "reasons": [
+      "Azure network declarations"
+    ],
+    "targetRef": "diagrams/inputs/long-label"
+  },
+  "title": "Long-label check · Network & controls"
+}

@@ -1,0 +1,269 @@
+{
+  "$schema": "docs/schemas/evidence-diagram-model.schema.json",
+  "contractVersion": "1.0.0",
+  "diagramId": "diagram.a7854f973c4cac8d2905.network-connectivity",
+  "edges": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:80"
+      ],
+      "from": "node.68c65b5b77a5362951f0",
+      "id": "edge.0e554e02e53afed3a5f5",
+      "label": "Management public IP reference",
+      "riskRefs": [],
+      "to": "node.e7990975dcd9304927a4",
+      "type": "management-public-ip-reference"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:74"
+      ],
+      "from": "node.68c65b5b77a5362951f0",
+      "id": "edge.81706a9ffe4ad3945174",
+      "label": "Public IP reference",
+      "riskRefs": [],
+      "to": "node.f5cbb7e929e797ba798e",
+      "type": "public-ip-reference"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:68"
+      ],
+      "from": "node.68c65b5b77a5362951f0",
+      "id": "edge.e1948e92240e57118452",
+      "label": "Policy attachment",
+      "riskRefs": [],
+      "to": "node.16160b596c7affec92e6",
+      "type": "firewall-policy-attachment"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:73"
+      ],
+      "from": "node.68c65b5b77a5362951f0",
+      "id": "edge.ea9d95b478089ee23fef",
+      "label": "Subnet reference",
+      "riskRefs": [],
+      "to": "node.9ca135be5cf90b9ff1bc",
+      "type": "configured-subnet"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:79"
+      ],
+      "from": "node.68c65b5b77a5362951f0",
+      "id": "edge.ef74bc83f38be48379e9",
+      "label": "Management subnet reference",
+      "riskRefs": [],
+      "to": "node.0e3cc96a4290a39ec24a",
+      "type": "configured-management-subnet"
+    }
+  ],
+  "groups": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:10"
+      ],
+      "id": "group.48fc0c12ca3c087f6725",
+      "label": "main · VNet declarations",
+      "type": "network"
+    }
+  ],
+  "kind": "network-topology",
+  "layout": {
+    "direction": "LR",
+    "maxNodes": 200,
+    "mode": "grid"
+  },
+  "limitations": [
+    "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+    "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+    "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+    "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+  ],
+  "nodes": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:62"
+      ],
+      "groupId": null,
+      "id": "node.68c65b5b77a5362951f0",
+      "label": "main",
+      "metadata": {
+        "address": "azurerm_firewall.main",
+        "evidenceKind": "declared-source",
+        "role": "firewall",
+        "typeLabel": "Azure Firewall"
+      },
+      "riskRefs": [],
+      "type": "azurerm_firewall"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:50"
+      ],
+      "groupId": null,
+      "id": "node.16160b596c7affec92e6",
+      "label": "main",
+      "metadata": {
+        "address": "azurerm_firewall_policy.main",
+        "evidenceKind": "declared-source",
+        "role": "policy",
+        "typeLabel": "Firewall policy"
+      },
+      "riskRefs": [],
+      "type": "azurerm_firewall_policy"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:32"
+      ],
+      "groupId": null,
+      "id": "node.f5cbb7e929e797ba798e",
+      "label": "fw",
+      "metadata": {
+        "address": "azurerm_public_ip.fw",
+        "evidenceKind": "declared-source",
+        "role": "public",
+        "typeLabel": "Public IP"
+      },
+      "riskRefs": [],
+      "type": "azurerm_public_ip"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:41"
+      ],
+      "groupId": null,
+      "id": "node.e7990975dcd9304927a4",
+      "label": "fw mgmt",
+      "metadata": {
+        "address": "azurerm_public_ip.fw_mgmt",
+        "evidenceKind": "declared-source",
+        "role": "public",
+        "typeLabel": "Public IP"
+      },
+      "riskRefs": [],
+      "type": "azurerm_public_ip"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:18"
+      ],
+      "groupId": "group.48fc0c12ca3c087f6725",
+      "id": "node.9ca135be5cf90b9ff1bc",
+      "label": "fw",
+      "metadata": {
+        "address": "azurerm_subnet.fw",
+        "evidenceKind": "declared-source",
+        "role": "subnet",
+        "typeLabel": "Subnet"
+      },
+      "riskRefs": [],
+      "type": "azurerm_subnet"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:25"
+      ],
+      "groupId": "group.48fc0c12ca3c087f6725",
+      "id": "node.0e3cc96a4290a39ec24a",
+      "label": "fw mgmt",
+      "metadata": {
+        "address": "azurerm_subnet.fw_mgmt",
+        "evidenceKind": "declared-source",
+        "role": "subnet",
+        "typeLabel": "Subnet"
+      },
+      "riskRefs": [],
+      "type": "azurerm_subnet"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/firewall-premium/firewall.tf:10"
+      ],
+      "groupId": "group.48fc0c12ca3c087f6725",
+      "id": "node.b431783e70dc043b6351",
+      "label": "main",
+      "metadata": {
+        "address": "azurerm_virtual_network.main",
+        "evidenceKind": "declared-source",
+        "role": "network",
+        "typeLabel": "Virtual network"
+      },
+      "riskRefs": [],
+      "type": "azurerm_virtual_network"
+    }
+  ],
+  "outputs": {
+    "authoritativeFormat": "json",
+    "companions": [
+      "drawio",
+      "svg",
+      "html"
+    ]
+  },
+  "provenance": {
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "generator": "architecture-views/2.6.0",
+    "inputRefs": [
+      "networking/firewall-premium/firewall.tf:10",
+      "networking/firewall-premium/firewall.tf:13",
+      "networking/firewall-premium/firewall.tf:18",
+      "networking/firewall-premium/firewall.tf:20",
+      "networking/firewall-premium/firewall.tf:25",
+      "networking/firewall-premium/firewall.tf:27",
+      "networking/firewall-premium/firewall.tf:32",
+      "networking/firewall-premium/firewall.tf:35",
+      "networking/firewall-premium/firewall.tf:41",
+      "networking/firewall-premium/firewall.tf:44",
+      "networking/firewall-premium/firewall.tf:50",
+      "networking/firewall-premium/firewall.tf:52",
+      "networking/firewall-premium/firewall.tf:62",
+      "networking/firewall-premium/firewall.tf:65",
+      "networking/firewall-premium/firewall.tf:68",
+      "networking/firewall-premium/firewall.tf:73",
+      "networking/firewall-premium/firewall.tf:74",
+      "networking/firewall-premium/firewall.tf:79",
+      "networking/firewall-premium/firewall.tf:80",
+      "networking/firewall-premium/main.tf:15"
+    ],
+    "sourceKinds": [
+      "iac"
+    ]
+  },
+  "review": {
+    "decisionRef": null,
+    "reviewedAtUtc": null,
+    "reviewerRole": null,
+    "status": "generated-unreviewed"
+  },
+  "scope": {
+    "abstraction": "infrastructure",
+    "applicability": "applicable",
+    "evidenceGaps": [
+      "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+      "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+      "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+      "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+    ],
+    "reasons": [
+      "Azure network declarations"
+    ],
+    "targetRef": "networking/firewall-premium"
+  },
+  "title": "Firewall Premium · Network & controls"
+}

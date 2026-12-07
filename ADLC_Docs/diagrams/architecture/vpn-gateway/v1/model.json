@@ -1,0 +1,183 @@
+{
+  "$schema": "docs/schemas/evidence-diagram-model.schema.json",
+  "contractVersion": "1.0.0",
+  "diagramId": "diagram.750749512b3d84b9ab57",
+  "edges": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:19"
+      ],
+      "from": "node.6c51e65eddf7543e014c",
+      "id": "edge.26a627cd5cd75547c3af",
+      "label": "contains",
+      "riskRefs": [],
+      "to": "node.fed2b30e1e7b0be2652a",
+      "type": "contains"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:13"
+      ],
+      "from": "node.6c51e65eddf7543e014c",
+      "id": "edge.2c362bd62272e70a9c63",
+      "label": "resource-group-reference",
+      "riskRefs": [],
+      "to": "node.8405257f274b10c753fb",
+      "type": "resource-group-reference"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:28"
+      ],
+      "from": "node.e512faa627c728ac45d1",
+      "id": "edge.c7457e99e29ebedca165",
+      "label": "resource-group-reference",
+      "riskRefs": [],
+      "to": "node.8405257f274b10c753fb",
+      "type": "resource-group-reference"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:21"
+      ],
+      "from": "node.fed2b30e1e7b0be2652a",
+      "id": "edge.d86739ee7240424e8624",
+      "label": "resource-group-reference",
+      "riskRefs": [],
+      "to": "node.8405257f274b10c753fb",
+      "type": "resource-group-reference"
+    }
+  ],
+  "groups": [],
+  "kind": "network-topology",
+  "layout": {
+    "direction": "LR",
+    "maxNodes": 200,
+    "mode": "grid"
+  },
+  "limitations": [
+    "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+    "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+    "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+    "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+  ],
+  "nodes": [
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:26"
+      ],
+      "groupId": null,
+      "id": "node.e512faa627c728ac45d1",
+      "label": "vpngw",
+      "metadata": {
+        "address": "azurerm_public_ip.vpngw",
+        "evidenceKind": "declared-source",
+        "role": "public",
+        "typeLabel": "Public IP"
+      },
+      "riskRefs": [],
+      "type": "azurerm_public_ip"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:5"
+      ],
+      "groupId": null,
+      "id": "node.8405257f274b10c753fb",
+      "label": "main",
+      "metadata": {
+        "address": "azurerm_resource_group.main",
+        "evidenceKind": "declared-source",
+        "role": "scope",
+        "typeLabel": "Resource group"
+      },
+      "riskRefs": [],
+      "type": "azurerm_resource_group"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:19"
+      ],
+      "groupId": null,
+      "id": "node.fed2b30e1e7b0be2652a",
+      "label": "gateway",
+      "metadata": {
+        "address": "azurerm_subnet.gateway",
+        "evidenceKind": "declared-source",
+        "role": "subnet",
+        "typeLabel": "Subnet"
+      },
+      "riskRefs": [],
+      "type": "azurerm_subnet"
+    },
+    {
+      "claimState": "stated",
+      "evidenceRefs": [
+        "networking/vpn-gateway/vpn-gateway.tf:11"
+      ],
+      "groupId": null,
+      "id": "node.6c51e65eddf7543e014c",
+      "label": "main",
+      "metadata": {
+        "address": "azurerm_virtual_network.main",
+        "evidenceKind": "declared-source",
+        "role": "network",
+        "typeLabel": "Virtual network"
+      },
+      "riskRefs": [],
+      "type": "azurerm_virtual_network"
+    }
+  ],
+  "outputs": {
+    "authoritativeFormat": "json",
+    "companions": [
+      "drawio",
+      "svg",
+      "html"
+    ]
+  },
+  "provenance": {
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "generator": "architecture-views/2.6.0",
+    "inputRefs": [
+      "networking/vpn-gateway/vpn-gateway.tf:11",
+      "networking/vpn-gateway/vpn-gateway.tf:13",
+      "networking/vpn-gateway/vpn-gateway.tf:19",
+      "networking/vpn-gateway/vpn-gateway.tf:21",
+      "networking/vpn-gateway/vpn-gateway.tf:26",
+      "networking/vpn-gateway/vpn-gateway.tf:28",
+      "networking/vpn-gateway/vpn-gateway.tf:5"
+    ],
+    "sourceKinds": [
+      "iac"
+    ]
+  },
+  "review": {
+    "decisionRef": null,
+    "reviewedAtUtc": null,
+    "reviewerRole": null,
+    "status": "generated-unreviewed"
+  },
+  "scope": {
+    "abstraction": "infrastructure",
+    "applicability": "applicable",
+    "evidenceGaps": [
+      "Declared source only; no provider validation, resolved deployment, traffic or effective-access claims.",
+      "Variable defaults are examples of declared inputs, not effective values. Instances and module calls are not expanded.",
+      "Coverage is limited to the Azure network profile. Unsupported resources and omitted relationships remain in the tables.",
+      "Source errors qualify the whole module. A diagnostic draft is a partial declaration view, not an accepted architecture."
+    ],
+    "reasons": [
+      "Azure network declarations"
+    ],
+    "targetRef": "networking/vpn-gateway"
+  },
+  "title": "VPN Gateway"
+}

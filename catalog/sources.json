@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "sources": {
+    "azure": {
+      "name": "Microsoft Azure architecture icons",
+      "page": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+      "terms": "https://learn.microsoft.com/en-us/azure/architecture/icons/#icon-terms",
+      "release": "v24",
+      "url": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V24.zip",
+      "sha256": "921594ccd1bf3d9c0a1bd7b6d924e050551a59342f2b353bb74bdcf761c35141",
+      "licenseNote": "Microsoft permits use in architecture diagrams, training materials and documentation under its icon terms. Preserve the artwork. V24 is pinned to reproduce the E42-33 diagrams.",
+      "includePrefixes": [
+        "Azure_Public_Service_Icons/Icons/"
+      ]
+    },
+    "aws": {
+      "name": "AWS architecture icons",
+      "page": "https://aws.amazon.com/architecture/icons/",
+      "terms": "https://aws.amazon.com/trademark-guidelines/",
+      "release": "2026-07-31",
+      "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+      "sha256": "d2d166c453526471749d520e0db022c459abef759d2946cf2dd1d1c992dc6526",
+      "licenseNote": "AWS provides this package for customer and partner architecture diagrams and related materials. Follow the AWS architecture icon instructions and trademark guidelines.",
+      "includePrefixes": [
+        "Architecture-Group-Icons_07312026/",
+        "Architecture-Service-Icons_07312026/",
+        "Category-Icons_07312026/",
+        "Resource-Icons_07312026/"
+      ]
+    },
+    "gcp": {
+      "name": "Google Cloud core product icons",
+      "page": "https://cloud.google.com/icons",
+      "terms": "https://about.google/brand-resource-center/guidance/",
+      "release": "snapshot-6531a10f58bc",
+      "url": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+      "sha256": "6531a10f58bc599c24d9a455d81dd757c1a03c3c43da9cddf639b859c1c1eece",
+      "licenseNote": "Google Cloud supplies product icons for diagrams and technical documentation. Follow Google brand guidance and preserve the official artwork.",
+      "includePrefixes": [
+        "Unique Icons/"
+      ]
+    },
+    "gcp-categories": {
+      "name": "Google Cloud product category icons",
+      "page": "https://cloud.google.com/icons",
+      "terms": "https://about.google/brand-resource-center/guidance/",
+      "release": "snapshot-e5bc3abd3527",
+      "url": "https://services.google.com/fh/files/misc/category-icons.zip",
+      "sha256": "e5bc3abd3527dc2500e9bff7f15870783e2c764129c49b7cd4c1b4e105345002",
+      "licenseNote": "Google Cloud supplies category icons for diagrams and technical documentation. Follow Google brand guidance and preserve the official artwork.",
+      "includePrefixes": [
+        "Category Icons/"
+      ]
+    },
+    "kubernetes": {
+      "name": "Kubernetes architecture icons",
+      "page": "https://github.com/kubernetes/community/tree/a620d469b204a55912856084eae1f92a299b4852/icons",
+      "terms": "https://github.com/kubernetes/community/blob/a620d469b204a55912856084eae1f92a299b4852/icons/README.md#license",
+      "release": "a620d469b204a55912856084eae1f92a299b4852",
+      "url": "https://codeload.github.com/kubernetes/community/zip/a620d469b204a55912856084eae1f92a299b4852",
+      "sha256": "72acad7d3c0860f6bd0024b1537a50b5907b2152d51d94fd2d8381e668077f9c",
+      "licenseNote": "The Kubernetes Icons Set offers a choice of Apache-2.0 or CC-BY-4.0. Follow the selected license and the Linux Foundation trademark guidance for the Kubernetes logo.",
+      "includePrefixes": [
+        "community-a620d469b204a55912856084eae1f92a299b4852/icons/svg/",
+        "community-a620d469b204a55912856084eae1f92a299b4852/icons/png/"
+      ]
+    }
+  }
+}

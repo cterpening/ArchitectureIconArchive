@@ -1,0 +1,111 @@
+{
+  "declarations": [
+    {
+      "address": "azurerm_public_ip.standby",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 29,
+        "line": 26,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_route_table.first",
+      "resourceType": "azurerm_route_table",
+      "source": {
+        "endLine": 19,
+        "line": 12,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_storage_account.outside_network_profile",
+      "resourceType": "azurerm_storage_account",
+      "source": {
+        "endLine": 33,
+        "line": 31,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_subnet.queue",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 10,
+        "line": 6,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet_route_table_association.queue",
+      "resourceType": "azurerm_subnet_route_table_association",
+      "source": {
+        "endLine": 24,
+        "line": 21,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_virtual_network.dispatch",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 4,
+        "line": 1,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "modules": [],
+  "views": [
+    {
+      "edgeIds": [
+        "edge.eac543a1d696480544a9"
+      ],
+      "nodeIds": [
+        "node.bfc0652ab21e04872952",
+        "node.e6e9f44fa36510de50fc",
+        "node.ef1626e885e903e2f1f7"
+      ],
+      "omittedEdgeIds": [
+        "edge.f5a0781059ed7edb49eb"
+      ],
+      "omittedNodeIds": [
+        "node.35ff908db0ab7aff3e57",
+        "node.f955bb88d6ded4a17282"
+      ],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "overview"
+    },
+    {
+      "edgeIds": [
+        "edge.eac543a1d696480544a9"
+      ],
+      "nodeIds": [
+        "node.bfc0652ab21e04872952",
+        "node.e6e9f44fa36510de50fc",
+        "node.ef1626e885e903e2f1f7",
+        "node.f955bb88d6ded4a17282"
+      ],
+      "omittedEdgeIds": [
+        "edge.f5a0781059ed7edb49eb"
+      ],
+      "omittedNodeIds": [
+        "node.35ff908db0ab7aff3e57"
+      ],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "network-connectivity"
+    }
+  ]
+}

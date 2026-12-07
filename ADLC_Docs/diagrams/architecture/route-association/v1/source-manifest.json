@@ -1,0 +1,47 @@
+{
+  "engine": "terraform",
+  "files": [
+    {
+      "bytes": 853,
+      "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+      "sha256": "b21c0587a620eaf3d91827448d90e1081d353bce13fc66f01586b37b6377f077"
+    }
+  ],
+  "generatedAtUtc": "2026-12-07T12:00:00Z",
+  "ignored": [],
+  "parser": {
+    "lark": "1.3.1",
+    "python-hcl2": "7.3.1",
+    "regex": "2025.9.18"
+  },
+  "reference": {
+    "origin": null,
+    "reviewedOn": null,
+    "role": "architectural-context-not-code-evidence",
+    "url": null
+  },
+  "runtime": {
+    "config/architecture/azure-network.json": "d7a2e1ac146e669758d856d3cfe3a960eb769220df11c829d924d3a59de49a1a",
+    "config/architecture/view-definitions.json": "5d83e7aba002b2381daf0aaa7902d360f77056e5a4a18170dd0368eb1257fcfc",
+    "config/tool-neutral/diagram-kind-catalog.json": "63708cba765203263435a8061dc0a97a0629ec007527206b74c94900547b949d",
+    "docs/schemas/architecture-presentation.schema.json": "29485ee5ec8dcf48127d9200e9ac2e87904b30a96f19fb834053c38283d7e38d",
+    "docs/schemas/architecture-view-manifest.schema.json": "0fe51e781bd5e61c3cc35fe4dced1aace55fb8df9fd7db6fb93b1ff42d85201d",
+    "docs/schemas/azure-iac-composition.schema.json": "45948d8f53e1c4399935215585a26c52cb8ea117797d912a20a56820a25385a0",
+    "docs/schemas/azure-iac-facts.schema.json": "e7467eb810a683ea80b3649410907021d35100d0136c6ba3e91b20d9c227e408",
+    "docs/schemas/azure-iac-source.schema.json": "f4997790c6dfbbf3e843281eb54bc0b9adfdb01e987aa600b58e4c10d8460632",
+    "docs/schemas/diagram-kind-catalog.schema.json": "09af204f3f2610f6e8f8ce2b106348f63894da1cbfc81c7456a04cff4be8aa79",
+    "docs/schemas/evidence-diagram-model.schema.json": "c60579d5b667b99b07d523f00549ce9bfab1c389bc19c296095cbbf15f4589d2",
+    "requirements/azure-iac.txt": "32e183e7bc75085ff070e919df48cd9217f296cc2fb94cde249c5c612eb90e7a",
+    "scripts/architecture_views.py": "6e6b5070fd85b067b0e2db2c48ff881f05e9bfe3966a85bad145369d15b2806a",
+    "scripts/azure_iac.py": "f93e08bfec41c2a630e93725c4af944593f9954d76438e5e4c165756abacd5fd",
+    "scripts/azure_iac_packages.py": "67f81ad2cb4ac88cbdaa9f034b1c906dca46380ce4be35c201f30734cf4c2ff2",
+    "scripts/azure_iac_profiles.py": "3cbb567192e29e26f742a801d1649c61bbc74bc7bc5bde2fbeea26f816e7cadd",
+    "scripts/azure_iac_render.py": "b2d7fd6c2d9c8bf49be1b3985f4352907b574fb06c26a530bd2b86d20763afb6",
+    "scripts/diagram_semantics.py": "be14f1b756685d156afecb96297364b6300575bfe98da87d5096b451d96e925d",
+    "scripts/diagram_tools.py": "cd794be6303a8eb7cd94d00c66c2ce1658b03622b4b6920719aa6952bbad7b97",
+    "scripts/validate_contract.py": "0275c31df5c574747a6cac58c8069f49d9eeb953f63af1d47145d3b19c5c891a"
+  },
+  "sourceDirectory": "fixtures/azure-iac-accuracy/tenant-neutral",
+  "sourceRevision": "af8b41e6c67fd5d384753fd2b9ce68efbfa85a73",
+  "version": "1.0.0"
+}

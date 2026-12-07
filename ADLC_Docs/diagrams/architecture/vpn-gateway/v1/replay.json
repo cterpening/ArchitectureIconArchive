@@ -1,0 +1,11 @@
+{
+  "options": {
+    "allowDiagnosticDraft": true,
+    "engine": "terraform",
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "referenceUrl": null,
+    "sourceDirectory": "networking/vpn-gateway",
+    "title": "VPN Gateway"
+  },
+  "version": "2.6.0"
+}

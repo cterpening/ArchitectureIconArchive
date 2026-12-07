@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+# A rendered package binds exact bytes, including the original icon assets.
+ADLC_Docs/diagrams/architecture/** -text
+diagrams/inputs/long-label/main.tf text eol=lf

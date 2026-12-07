@@ -1,0 +1,767 @@
+{
+  "basis": "declared-source",
+  "coverage": [
+    {
+      "address": "azurerm_log_analytics_workspace.main",
+      "resourceType": "azurerm_log_analytics_workspace",
+      "source": {
+        "endLine": 21,
+        "line": 13,
+        "path": "networking/vpn-gateway/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_monitor_diagnostic_setting.main",
+      "resourceType": "azurerm_monitor_diagnostic_setting",
+      "source": {
+        "endLine": 37,
+        "line": 23,
+        "path": "networking/vpn-gateway/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_public_ip.vpngw",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 33,
+        "line": 26,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_resource_group.main",
+      "resourceType": "azurerm_resource_group",
+      "source": {
+        "endLine": 9,
+        "line": 5,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet.gateway",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 24,
+        "line": 19,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_user_assigned_identity.main",
+      "resourceType": "azurerm_user_assigned_identity",
+      "source": {
+        "endLine": 11,
+        "line": 5,
+        "path": "networking/vpn-gateway/monitoring.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_virtual_network.main",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 17,
+        "line": 11,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_virtual_network_gateway.main",
+      "resourceType": "azurerm_virtual_network_gateway",
+      "source": {
+        "endLine": 53,
+        "line": 35,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    }
+  ],
+  "defaults": [
+    {
+      "default": {
+        "references": [],
+        "source": {
+          "endLine": 10,
+          "line": 10,
+          "path": "networking/vpn-gateway/variables.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "dev"
+      },
+      "name": "environment",
+      "required": false,
+      "source": {
+        "endLine": 11,
+        "line": 7,
+        "path": "networking/vpn-gateway/variables.tf",
+        "precision": "block"
+      }
+    },
+    {
+      "default": {
+        "references": [],
+        "source": {
+          "endLine": 4,
+          "line": 4,
+          "path": "networking/vpn-gateway/variables.tf",
+          "precision": "block"
+        },
+        "state": "literal",
+        "value": "eastus2"
+      },
+      "name": "location",
+      "required": false,
+      "source": {
+        "endLine": 5,
+        "line": 1,
+        "path": "networking/vpn-gateway/variables.tf",
+        "precision": "block"
+      }
+    }
+  ],
+  "diagnostics": [
+    {
+      "code": "undeclared-reference",
+      "relatedSources": [],
+      "severity": "error",
+      "source": {
+        "endLine": 12,
+        "line": 12,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "subject": "local.environment"
+    },
+    {
+      "code": "undeclared-reference",
+      "relatedSources": [],
+      "severity": "error",
+      "source": {
+        "endLine": 27,
+        "line": 27,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "subject": "local.environment"
+    },
+    {
+      "code": "undeclared-reference",
+      "relatedSources": [],
+      "severity": "error",
+      "source": {
+        "endLine": 36,
+        "line": 36,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "subject": "local.environment"
+    }
+  ],
+  "engine": "terraform",
+  "locals": [
+    {
+      "name": "local.location",
+      "value": {
+        "display": "var.location",
+        "references": [
+          "var.location"
+        ],
+        "source": {
+          "endLine": 3,
+          "line": 3,
+          "path": "networking/vpn-gateway/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    },
+    {
+      "name": "local.resource_group_name",
+      "value": {
+        "display": "Unresolved expression; references: var.environment",
+        "references": [
+          "var.environment"
+        ],
+        "source": {
+          "endLine": 7,
+          "line": 7,
+          "path": "networking/vpn-gateway/locals.tf",
+          "precision": "block"
+        },
+        "state": "expression"
+      }
+    }
+  ],
+  "modules": [],
+  "relationships": [
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.main",
+      "id": "edge.26a627cd5cd75547c3af",
+      "kind": "contains",
+      "source": {
+        "endLine": 24,
+        "line": 19,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.gateway",
+      "via": "azurerm_subnet.gateway"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.main",
+      "id": "edge.2c362bd62272e70a9c63",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 13,
+        "line": 13,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_virtual_network.main"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_public_ip.vpngw",
+      "id": "edge.c7457e99e29ebedca165",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 28,
+        "line": 28,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_public_ip.vpngw"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_subnet.gateway",
+      "id": "edge.d86739ee7240424e8624",
+      "kind": "resource-group-reference",
+      "source": {
+        "endLine": 21,
+        "line": 21,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_resource_group.main",
+      "via": "azurerm_subnet.gateway"
+    }
+  ],
+  "resources": [
+    {
+      "address": "azurerm_public_ip.vpngw",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.e512faa627c728ac45d1",
+      "localName": "vpngw",
+      "resourceType": "azurerm_public_ip",
+      "role": "public",
+      "source": {
+        "endLine": 33,
+        "line": 26,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Public IP",
+      "values": {
+        "allocation_method": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 30,
+                "line": 30,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 30,
+            "line": 30,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Static"
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 29,
+                "line": 29,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 5,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 29,
+            "line": 29,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "Unresolved expression; references: local.environment",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 27,
+                "line": 27,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.environment"
+          ],
+          "source": {
+            "endLine": 27,
+            "line": 27,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 28,
+                "line": 28,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 5,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 28,
+            "line": 28,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "sku": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 31,
+                "line": 31,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 31,
+            "line": 31,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Standard"
+        }
+      }
+    },
+    {
+      "address": "azurerm_resource_group.main",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.8405257f274b10c753fb",
+      "localName": "main",
+      "resourceType": "azurerm_resource_group",
+      "role": "scope",
+      "source": {
+        "endLine": 9,
+        "line": 5,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Resource group",
+      "values": {
+        "location": {
+          "display": "local.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 7,
+                "line": 7,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 3,
+                "line": 3,
+                "path": "networking/vpn-gateway/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 5,
+                "line": 1,
+                "path": "networking/vpn-gateway/variables.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 4,
+                "line": 4,
+                "path": "networking/vpn-gateway/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "input-default",
+            "value": "eastus2"
+          },
+          "references": [
+            "local.location"
+          ],
+          "source": {
+            "endLine": 7,
+            "line": 7,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "local.resource_group_name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 6,
+                "line": 6,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 7,
+                "line": 7,
+                "path": "networking/vpn-gateway/locals.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 11,
+                "line": 7,
+                "path": "networking/vpn-gateway/variables.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.resource_group_name"
+          ],
+          "source": {
+            "endLine": 6,
+            "line": 6,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_subnet.gateway",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.fed2b30e1e7b0be2652a",
+      "localName": "gateway",
+      "resourceType": "azurerm_subnet",
+      "role": "subnet",
+      "source": {
+        "endLine": 24,
+        "line": 19,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Subnet",
+      "values": {
+        "address_prefixes": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 23,
+                "line": 23,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 23,
+            "line": 23,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.0.255.0/27"
+          ]
+        },
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 20,
+                "line": 20,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 20,
+            "line": 20,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "GatewaySubnet"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 21,
+                "line": 21,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 5,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 21,
+            "line": 21,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "virtual_network_name": {
+          "display": "azurerm_virtual_network.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 22,
+                "line": 22,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 17,
+                "line": 11,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_virtual_network.main"
+          ],
+          "source": {
+            "endLine": 22,
+            "line": 22,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_virtual_network.main",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.6c51e65eddf7543e014c",
+      "localName": "main",
+      "resourceType": "azurerm_virtual_network",
+      "role": "network",
+      "source": {
+        "endLine": 17,
+        "line": 11,
+        "path": "networking/vpn-gateway/vpn-gateway.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Virtual network",
+      "values": {
+        "address_space": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 15,
+                "line": 15,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 15,
+            "line": 15,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.0.0.0/16"
+          ]
+        },
+        "location": {
+          "display": "azurerm_resource_group.main.location",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 14,
+                "line": 14,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 5,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 14,
+            "line": 14,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "name": {
+          "display": "Unresolved expression; references: local.environment",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 12,
+                "line": 12,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "unsupported-expression"
+          },
+          "references": [
+            "local.environment"
+          ],
+          "source": {
+            "endLine": 12,
+            "line": 12,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "resource_group_name": {
+          "display": "azurerm_resource_group.main.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 13,
+                "line": 13,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 9,
+                "line": 5,
+                "path": "networking/vpn-gateway/vpn-gateway.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_resource_group.main"
+          ],
+          "source": {
+            "endLine": 13,
+            "line": 13,
+            "path": "networking/vpn-gateway/vpn-gateway.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    }
+  ],
+  "sourceDirectory": "networking/vpn-gateway",
+  "status": "diagnostic-draft",
+  "version": "1.1.0"
+}

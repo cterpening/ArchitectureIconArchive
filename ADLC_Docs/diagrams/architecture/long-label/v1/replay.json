@@ -1,0 +1,11 @@
+{
+  "options": {
+    "allowDiagnosticDraft": false,
+    "engine": "terraform",
+    "generatedAtUtc": "2026-12-07T12:00:00Z",
+    "referenceUrl": null,
+    "sourceDirectory": "diagrams/inputs/long-label",
+    "title": "Long-label check"
+  },
+  "version": "2.6.0"
+}

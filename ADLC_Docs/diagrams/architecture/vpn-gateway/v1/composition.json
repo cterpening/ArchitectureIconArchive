@@ -1,0 +1,46 @@
+{
+  "sourceDirectory": "networking/vpn-gateway",
+  "version": "1.0.0",
+  "views": {
+    "network-connectivity": {
+      "mode": "automatic",
+      "positions": {
+        "node.6c51e65eddf7543e014c": [
+          60,
+          160,
+          240,
+          100
+        ],
+        "node.e512faa627c728ac45d1": [
+          400,
+          160,
+          240,
+          100
+        ],
+        "node.fed2b30e1e7b0be2652a": [
+          60,
+          310,
+          240,
+          100
+        ]
+      }
+    },
+    "overview": {
+      "mode": "automatic",
+      "positions": {
+        "node.6c51e65eddf7543e014c": [
+          60,
+          160,
+          240,
+          100
+        ],
+        "node.fed2b30e1e7b0be2652a": [
+          60,
+          310,
+          240,
+          100
+        ]
+      }
+    }
+  }
+}

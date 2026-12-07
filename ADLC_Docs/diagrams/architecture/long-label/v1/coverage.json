@@ -1,0 +1,38 @@
+{
+  "declarations": [
+    {
+      "address": "azurerm_virtual_network.WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 1,
+        "line": 1,
+        "path": "diagrams/inputs/long-label/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "modules": [],
+  "views": [
+    {
+      "edgeIds": [],
+      "nodeIds": [
+        "node.293101b3c8f655552144"
+      ],
+      "omittedEdgeIds": [],
+      "omittedNodeIds": [],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "overview"
+    },
+    {
+      "edgeIds": [],
+      "nodeIds": [
+        "node.293101b3c8f655552144"
+      ],
+      "omittedEdgeIds": [],
+      "omittedNodeIds": [],
+      "reason": "Resource groups/association declarations are tabular; containment uses VNet groups. Overview omits public IPs, rule groups and deployment dependencies.",
+      "view": "network-connectivity"
+    }
+  ]
+}

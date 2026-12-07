@@ -1,0 +1,537 @@
+{
+  "basis": "declared-source",
+  "coverage": [
+    {
+      "address": "azurerm_public_ip.standby",
+      "resourceType": "azurerm_public_ip",
+      "source": {
+        "endLine": 29,
+        "line": 26,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_route_table.first",
+      "resourceType": "azurerm_route_table",
+      "source": {
+        "endLine": 19,
+        "line": 12,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_storage_account.outside_network_profile",
+      "resourceType": "azurerm_storage_account",
+      "source": {
+        "endLine": 33,
+        "line": 31,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "unsupported"
+    },
+    {
+      "address": "azurerm_subnet.queue",
+      "resourceType": "azurerm_subnet",
+      "source": {
+        "endLine": 10,
+        "line": 6,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_subnet_route_table_association.queue",
+      "resourceType": "azurerm_subnet_route_table_association",
+      "source": {
+        "endLine": 24,
+        "line": 21,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    },
+    {
+      "address": "azurerm_virtual_network.dispatch",
+      "resourceType": "azurerm_virtual_network",
+      "source": {
+        "endLine": 4,
+        "line": 1,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "status": "supported"
+    }
+  ],
+  "defaults": [],
+  "diagnostics": [],
+  "engine": "terraform",
+  "locals": [],
+  "modules": [],
+  "relationships": [
+    {
+      "detailId": "",
+      "from": "azurerm_subnet.queue",
+      "id": "edge.eac543a1d696480544a9",
+      "kind": "subnet-route-table-association",
+      "source": {
+        "endLine": 23,
+        "line": 23,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_route_table.first",
+      "via": "azurerm_subnet_route_table_association.queue"
+    },
+    {
+      "detailId": "",
+      "from": "azurerm_virtual_network.dispatch",
+      "id": "edge.f5a0781059ed7edb49eb",
+      "kind": "contains",
+      "source": {
+        "endLine": 10,
+        "line": 6,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "to": "azurerm_subnet.queue",
+      "via": "azurerm_subnet.queue"
+    }
+  ],
+  "resources": [
+    {
+      "address": "azurerm_public_ip.standby",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.f955bb88d6ded4a17282",
+      "localName": "standby",
+      "resourceType": "azurerm_public_ip",
+      "role": "public",
+      "source": {
+        "endLine": 29,
+        "line": 26,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Public IP",
+      "values": {
+        "allocation_method": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 28,
+                "line": 28,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 28,
+            "line": 28,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "Static"
+        },
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 27,
+                "line": 27,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 27,
+            "line": 27,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "standby"
+        }
+      }
+    },
+    {
+      "address": "azurerm_route_table.first",
+      "blocks": [
+        {
+          "children": [],
+          "id": "detail.26936661b071f2a0726d",
+          "kind": "route",
+          "source": {
+            "endLine": 18,
+            "line": 14,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "values": {
+            "address_prefix": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 16,
+                    "line": 16,
+                    "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 16,
+                "line": 16,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "10.24.0.0/16"
+            },
+            "name": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 15,
+                    "line": 15,
+                    "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 15,
+                "line": 15,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "internal"
+            },
+            "next_hop_type": {
+              "origin": {
+                "evidence": [
+                  {
+                    "endLine": 17,
+                    "line": 17,
+                    "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                    "precision": "block"
+                  }
+                ],
+                "kind": "explicit-literal"
+              },
+              "references": [],
+              "source": {
+                "endLine": 17,
+                "line": 17,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              "state": "literal",
+              "value": "VnetLocal"
+            }
+          }
+        }
+      ],
+      "detailProfile": {
+        "id": "user-defined-route",
+        "version": "1.0.0"
+      },
+      "dynamicBlocks": [],
+      "id": "node.ef1626e885e903e2f1f7",
+      "localName": "first",
+      "resourceType": "azurerm_route_table",
+      "role": "control",
+      "source": {
+        "endLine": 19,
+        "line": 12,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Route table",
+      "values": {
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 13,
+                "line": 13,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 13,
+            "line": 13,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "first"
+        }
+      }
+    },
+    {
+      "address": "azurerm_subnet.queue",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.e6e9f44fa36510de50fc",
+      "localName": "queue",
+      "resourceType": "azurerm_subnet",
+      "role": "subnet",
+      "source": {
+        "endLine": 10,
+        "line": 6,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Subnet",
+      "values": {
+        "address_prefixes": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 8,
+                "line": 8,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 8,
+            "line": 8,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.42.1.0/24"
+          ]
+        },
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 7,
+                "line": 7,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 7,
+            "line": 7,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "queue"
+        },
+        "virtual_network_name": {
+          "display": "azurerm_virtual_network.dispatch.name",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 9,
+                "line": 9,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 4,
+                "line": 1,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_virtual_network.dispatch"
+          ],
+          "source": {
+            "endLine": 9,
+            "line": 9,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_subnet_route_table_association.queue",
+      "blocks": [],
+      "detailProfile": {
+        "id": "user-defined-route",
+        "version": "1.0.0"
+      },
+      "dynamicBlocks": [],
+      "id": "node.35ff908db0ab7aff3e57",
+      "localName": "queue",
+      "resourceType": "azurerm_subnet_route_table_association",
+      "role": "association",
+      "source": {
+        "endLine": 24,
+        "line": 21,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Subnet route association",
+      "values": {
+        "route_table_id": {
+          "display": "azurerm_route_table.first.id",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 23,
+                "line": 23,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 19,
+                "line": 12,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_route_table.first"
+          ],
+          "source": {
+            "endLine": 23,
+            "line": 23,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        },
+        "subnet_id": {
+          "display": "azurerm_subnet.queue.id",
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 22,
+                "line": 22,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              },
+              {
+                "endLine": 10,
+                "line": 6,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "source-reference"
+          },
+          "references": [
+            "azurerm_subnet.queue"
+          ],
+          "source": {
+            "endLine": 22,
+            "line": 22,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "expression"
+        }
+      }
+    },
+    {
+      "address": "azurerm_virtual_network.dispatch",
+      "blocks": [],
+      "dynamicBlocks": [],
+      "id": "node.bfc0652ab21e04872952",
+      "localName": "dispatch",
+      "resourceType": "azurerm_virtual_network",
+      "role": "network",
+      "source": {
+        "endLine": 4,
+        "line": 1,
+        "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+        "precision": "block"
+      },
+      "typeLabel": "Virtual network",
+      "values": {
+        "address_space": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 3,
+                "line": 3,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 3,
+            "line": 3,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": [
+            "10.42.0.0/16"
+          ]
+        },
+        "name": {
+          "origin": {
+            "evidence": [
+              {
+                "endLine": 2,
+                "line": 2,
+                "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+                "precision": "block"
+              }
+            ],
+            "kind": "explicit-literal"
+          },
+          "references": [],
+          "source": {
+            "endLine": 2,
+            "line": 2,
+            "path": "fixtures/azure-iac-accuracy/tenant-neutral/main.tf",
+            "precision": "block"
+          },
+          "state": "literal",
+          "value": "dispatch"
+        }
+      }
+    }
+  ],
+  "sourceDirectory": "fixtures/azure-iac-accuracy/tenant-neutral",
+  "status": "source-qualified-draft",
+  "version": "1.1.0"
+}
