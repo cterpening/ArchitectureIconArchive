@@ -1,14 +1,21 @@
 # Architecture Icon Archive
 
-[Open the E42-33 diagram review](ADLC_Docs/diagrams/architecture/index.html) in a browser. The four cases include eight SVG diagrams and four editable two-sheet Draw.io files. Firewall Premium shows the Azure Firewall, firewall policy, public IP, subnet and virtual network symbols. The route-association case adds the route-table symbol.
+**Use current publisher icons without changing the diagrams you've already shipped.** Download original SVG and PNG files, select exactly what a project needs, and reproduce the same bytes later, including offline.
 
-The archive CLI fetches a publisher ZIP, checks its SHA-256, and records each selected SVG and PNG with its original filename and digest. It supports Python 3.11 or later and uses the standard library. The diagrams and their six selected Azure symbols are in Git. Full vendor ZIPs and inventories live in the local `archive/` directory.
+![Workflow: Official publisher ZIP, reviewed project lock, and reproducible icons with a provenance receipt](examples/icon-pipeline.svg)
+
+- **Try it:** [Download and replay a two-icon Azure example](examples/README.md) with Python 3.11+, no third-party Python packages.
+- **See it in a diagram:** [Four editable Draw.io cases](ADLC_Docs/diagrams/architecture/index.html) use six pinned Azure V24 symbols. For details, see [diagram rebuild and validation](diagrams/README.md).
+- **Keep it portable:** Commit a project's lock file, not a vendor ZIP. The generated receipt records the package and icon hashes, original member paths, and publisher usage terms.
+
+Full vendor ZIPs and inventories stay in a local cache. This project does not grant rights to third-party artwork. Check the publisher's terms before reusing or redistributing icons.
 
 ## Available sources
 
 | Source ID | Pinned release | SVG and PNG files | Publisher |
 | --- | --- | ---: | --- |
-| `azure` | V24, used for the diagrams | 714 | [Microsoft Azure](https://learn.microsoft.com/en-us/azure/architecture/icons/) |
+| `azure-v25` | V25, current Microsoft download | 721 | [Microsoft Azure](https://learn.microsoft.com/en-us/azure/architecture/icons/) |
+| `azure` | V24, retained for diagram replay | 714 | [Microsoft Azure](https://learn.microsoft.com/en-us/azure/architecture/icons/) |
 | `aws` | July 31, 2026 | 4,035 | [AWS Architecture](https://aws.amazon.com/architecture/icons/) |
 | `gcp` | Core products, snapshot `6531a10f58bc` | 38 | [Google Cloud](https://cloud.google.com/icons) |
 | `gcp-categories` | Product categories, snapshot `e5bc3abd3527` | 52 | [Google Cloud](https://cloud.google.com/icons) |
@@ -18,6 +25,8 @@ The archive CLI fetches a publisher ZIP, checks its SHA-256, and records each se
 | `simple-icons` | 16.40.0 | 3,477 | [Simple Icons](https://github.com/simple-icons/simple-icons/releases/tag/16.40.0) |
 
 The counts include size, color, format and labeling variants. The [source catalog](catalog/sources.json) records the exact ZIP URLs, full digests, selected directories and publisher usage terms.
+
+Microsoft's November 2026 pack includes Azure HorizonDB, Azure Container Apps Sandboxes, Azure Device Registry and Azure Confidential Clean Rooms. Start with `azure-v25` on new projects. Existing diagram fixtures intentionally remain on V24. See [the source check](catalog/UPSTREAM.md) for how the pins were reviewed.
 
 ## DevOps and AI tools
 

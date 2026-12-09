@@ -13,6 +13,18 @@
         "Azure_Public_Service_Icons/Icons/"
       ]
     },
+    "azure-v25": {
+      "name": "Microsoft Azure architecture icons",
+      "page": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+      "terms": "https://learn.microsoft.com/en-us/azure/architecture/icons/#icon-terms",
+      "release": "v25",
+      "url": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V25.zip",
+      "sha256": "f293d99252b3638557dd08ccbff9f2529083473d39b373fb2af29a7200351339",
+      "licenseNote": "Microsoft permits use in architecture diagrams, training materials and documentation under its icon terms. Preserve the original artwork; the ZIP remains with the publisher.",
+      "includePrefixes": [
+        "Azure_Public_Service_Icons/Icons/"
+      ]
+    },
     "aws": {
       "name": "AWS architecture icons",
       "page": "https://aws.amazon.com/architecture/icons/",

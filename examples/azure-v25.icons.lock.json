@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sources": {
+    "azure-v25": {
+      "name": "Microsoft Azure architecture icons",
+      "page": "https://learn.microsoft.com/en-us/azure/architecture/icons/",
+      "terms": "https://learn.microsoft.com/en-us/azure/architecture/icons/#icon-terms",
+      "release": "v25",
+      "url": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V25.zip",
+      "sha256": "f293d99252b3638557dd08ccbff9f2529083473d39b373fb2af29a7200351339",
+      "licenseNote": "Microsoft permits use in architecture diagrams, training materials and documentation under its icon terms. Preserve the original artwork; the ZIP remains with the publisher.",
+      "includePrefixes": [
+        "Azure_Public_Service_Icons/Icons/"
+      ]
+    }
+  },
+  "icons": [
+    {
+      "name": "azure-virtual-network.svg",
+      "source": "azure-v25",
+      "member": "Azure_Public_Service_Icons/Icons/networking/10061-icon-service-Virtual-Networks.svg",
+      "sha256": "64a5e75ecef2f9f69067faa2eb131266cb8f2858706f8ab74bfea5ad0d98b14d"
+    },
+    {
+      "name": "azure-horizondb.svg",
+      "source": "azure-v25",
+      "member": "Azure_Public_Service_Icons/Icons/new icons/038749693-icon-service-Azure-HorizonDB.svg",
+      "sha256": "5dea976f11f82b88df0a176e4575a7bb71edcc3b372df762fd673a9b768b8074"
+    }
+  ]
+}
